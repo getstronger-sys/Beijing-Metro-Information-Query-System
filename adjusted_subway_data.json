@@ -1,0 +1,6507 @@
+{
+    "古城": {
+        "neighbors": [
+            {
+                "name": "八角游乐园",
+                "distance": 1921,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "八角游乐园": {
+        "neighbors": [
+            {
+                "name": "古城",
+                "distance": 1921,
+                "line": "一号线"
+            },
+            {
+                "name": "八宝山",
+                "distance": 1953,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "八宝山": {
+        "neighbors": [
+            {
+                "name": "八角游乐园",
+                "distance": 1953,
+                "line": "一号线"
+            },
+            {
+                "name": "玉泉路",
+                "distance": 1479,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "玉泉路": {
+        "neighbors": [
+            {
+                "name": "八宝山",
+                "distance": 1479,
+                "line": "一号线"
+            },
+            {
+                "name": "五棵松",
+                "distance": 1810,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "五棵松": {
+        "neighbors": [
+            {
+                "name": "玉泉路",
+                "distance": 1810,
+                "line": "一号线"
+            },
+            {
+                "name": "万寿路",
+                "distance": 1778,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "万寿路": {
+        "neighbors": [
+            {
+                "name": "五棵松",
+                "distance": 1778,
+                "line": "一号线"
+            },
+            {
+                "name": "公主坟",
+                "distance": 1313,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "公主坟": {
+        "neighbors": [
+            {
+                "name": "万寿路",
+                "distance": 1313,
+                "line": "一号线"
+            },
+            {
+                "name": "军事博物馆",
+                "distance": 1172,
+                "line": "一号线"
+            },
+            {
+                "name": "莲花桥",
+                "distance": 1041,
+                "line": "十号线"
+            },
+            {
+                "name": "西钓鱼台",
+                "distance": 2386,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "军事博物馆": {
+        "neighbors": [
+            {
+                "name": "公主坟",
+                "distance": 1172,
+                "line": "一号线"
+            },
+            {
+                "name": "木樨地",
+                "distance": 1166,
+                "line": "一号线"
+            },
+            {
+                "name": "白堆子",
+                "distance": 1912,
+                "line": "九号线"
+            },
+            {
+                "name": "北京西站",
+                "distance": 1398,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "木樨地": {
+        "neighbors": [
+            {
+                "name": "军事博物馆",
+                "distance": 1166,
+                "line": "一号线"
+            },
+            {
+                "name": "南礼士路",
+                "distance": 1291,
+                "line": "一号线"
+            },
+            {
+                "name": "玉渊潭东门",
+                "distance": 565,
+                "line": "十六号线"
+            },
+            {
+                "name": "达官营",
+                "distance": 2004,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "南礼士路": {
+        "neighbors": [
+            {
+                "name": "木樨地",
+                "distance": 1291,
+                "line": "一号线"
+            },
+            {
+                "name": "复兴门",
+                "distance": 424,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "复兴门": {
+        "neighbors": [
+            {
+                "name": "南礼士路",
+                "distance": 424,
+                "line": "一号线"
+            },
+            {
+                "name": "西单",
+                "distance": 1590,
+                "line": "一号线"
+            },
+            {
+                "name": "阜成门",
+                "distance": 1832,
+                "line": "二号线"
+            },
+            {
+                "name": "长椿街",
+                "distance": 1234,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "西单": {
+        "neighbors": [
+            {
+                "name": "复兴门",
+                "distance": 1590,
+                "line": "一号线"
+            },
+            {
+                "name": "天安门西",
+                "distance": 1217,
+                "line": "一号线"
+            },
+            {
+                "name": "灵境胡同",
+                "distance": 1011,
+                "line": "四号线"
+            },
+            {
+                "name": "宣武门",
+                "distance": 815,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "天安门西": {
+        "neighbors": [
+            {
+                "name": "西单",
+                "distance": 1217,
+                "line": "一号线"
+            },
+            {
+                "name": "天安门东",
+                "distance": 925,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天安门东": {
+        "neighbors": [
+            {
+                "name": "天安门西",
+                "distance": 925,
+                "line": "一号线"
+            },
+            {
+                "name": "王府井",
+                "distance": 852,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "王府井": {
+        "neighbors": [
+            {
+                "name": "天安门东",
+                "distance": 852,
+                "line": "一号线"
+            },
+            {
+                "name": "东单",
+                "distance": 774,
+                "line": "一号线"
+            },
+            {
+                "name": "金鱼胡同",
+                "distance": 762,
+                "line": "八号线"
+            },
+            {
+                "name": "前门",
+                "distance": 1857,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "东单": {
+        "neighbors": [
+            {
+                "name": "王府井",
+                "distance": 774,
+                "line": "一号线"
+            },
+            {
+                "name": "建国门",
+                "distance": 1230,
+                "line": "一号线"
+            },
+            {
+                "name": "灯市口",
+                "distance": 945,
+                "line": "五号线"
+            },
+            {
+                "name": "崇文门",
+                "distance": 821,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "建国门": {
+        "neighbors": [
+            {
+                "name": "东单",
+                "distance": 1230,
+                "line": "一号线"
+            },
+            {
+                "name": "永安里",
+                "distance": 1377,
+                "line": "一号线"
+            },
+            {
+                "name": "北京站",
+                "distance": 945,
+                "line": "二号线"
+            },
+            {
+                "name": "朝阳门",
+                "distance": 1763,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "永安里": {
+        "neighbors": [
+            {
+                "name": "建国门",
+                "distance": 1377,
+                "line": "一号线"
+            },
+            {
+                "name": "国贸",
+                "distance": 790,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "国贸": {
+        "neighbors": [
+            {
+                "name": "永安里",
+                "distance": 790,
+                "line": "一号线"
+            },
+            {
+                "name": "大望路",
+                "distance": 1385,
+                "line": "一号线"
+            },
+            {
+                "name": "金台夕照",
+                "distance": 835,
+                "line": "十号线"
+            },
+            {
+                "name": "双井",
+                "distance": 1759,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "大望路": {
+        "neighbors": [
+            {
+                "name": "国贸",
+                "distance": 1385,
+                "line": "一号线"
+            },
+            {
+                "name": "四惠",
+                "distance": 1673,
+                "line": "一号线"
+            },
+            {
+                "name": "九龙山",
+                "distance": 1780,
+                "line": "十四号线"
+            },
+            {
+                "name": "金台路",
+                "distance": 1602,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "四惠": {
+        "neighbors": [
+            {
+                "name": "大望路",
+                "distance": 1673,
+                "line": "一号线"
+            },
+            {
+                "name": "四惠东",
+                "distance": 1714,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "四惠东": {
+        "neighbors": [
+            {
+                "name": "四惠",
+                "distance": 1714,
+                "line": "一号线"
+            },
+            {
+                "name": "高碑店",
+                "distance": 1375,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "高碑店": {
+        "neighbors": [
+            {
+                "name": "四惠东",
+                "distance": 1375,
+                "line": "一号线"
+            },
+            {
+                "name": "传媒大学",
+                "distance": 2002,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "传媒大学": {
+        "neighbors": [
+            {
+                "name": "高碑店",
+                "distance": 2002,
+                "line": "一号线"
+            },
+            {
+                "name": "双桥",
+                "distance": 1894,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "双桥": {
+        "neighbors": [
+            {
+                "name": "传媒大学",
+                "distance": 1894,
+                "line": "一号线"
+            },
+            {
+                "name": "管庄",
+                "distance": 1912,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "管庄": {
+        "neighbors": [
+            {
+                "name": "双桥",
+                "distance": 1912,
+                "line": "一号线"
+            },
+            {
+                "name": "八里桥",
+                "distance": 1763,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "八里桥": {
+        "neighbors": [
+            {
+                "name": "管庄",
+                "distance": 1763,
+                "line": "一号线"
+            },
+            {
+                "name": "通州北苑",
+                "distance": 1700,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "通州北苑": {
+        "neighbors": [
+            {
+                "name": "八里桥",
+                "distance": 1700,
+                "line": "一号线"
+            },
+            {
+                "name": "果园",
+                "distance": 1465,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "果园": {
+        "neighbors": [
+            {
+                "name": "通州北苑",
+                "distance": 1465,
+                "line": "一号线"
+            },
+            {
+                "name": "九棵树",
+                "distance": 990,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "九棵树": {
+        "neighbors": [
+            {
+                "name": "果园",
+                "distance": 990,
+                "line": "一号线"
+            },
+            {
+                "name": "梨园",
+                "distance": 1225,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "梨园": {
+        "neighbors": [
+            {
+                "name": "九棵树",
+                "distance": 1225,
+                "line": "一号线"
+            },
+            {
+                "name": "临河里",
+                "distance": 1257,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "临河里": {
+        "neighbors": [
+            {
+                "name": "梨园",
+                "distance": 1257,
+                "line": "一号线"
+            },
+            {
+                "name": "土桥",
+                "distance": 776,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "土桥": {
+        "neighbors": [
+            {
+                "name": "临河里",
+                "distance": 776,
+                "line": "一号线"
+            },
+            {
+                "name": "花庄",
+                "distance": 2238,
+                "line": "一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "花庄": {
+        "neighbors": [
+            {
+                "name": "土桥",
+                "distance": 2238,
+                "line": "一号线"
+            },
+            {
+                "name": "环球度假区",
+                "distance": 1863,
+                "line": "一号线"
+            },
+            {
+                "name": "高楼金",
+                "distance": 1425,
+                "line": "七号线"
+            },
+            {
+                "name": "环球度假区",
+                "distance": 1769,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "环球度假区": {
+        "neighbors": [
+            {
+                "name": "花庄",
+                "distance": 1863,
+                "line": "一号线"
+            },
+            {
+                "name": "花庄",
+                "distance": 1769,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "西直门": {
+        "neighbors": [
+            {
+                "name": "车公庄",
+                "distance": 909,
+                "line": "二号线"
+            },
+            {
+                "name": "积水潭",
+                "distance": 1899,
+                "line": "二号线"
+            },
+            {
+                "name": "动物园",
+                "distance": 1441,
+                "line": "四号线"
+            },
+            {
+                "name": "新街口",
+                "distance": 1025,
+                "line": "四号线"
+            },
+            {
+                "name": "大钟寺",
+                "distance": 2839,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "车公庄": {
+        "neighbors": [
+            {
+                "name": "西直门",
+                "distance": 909,
+                "line": "二号线"
+            },
+            {
+                "name": "阜成门",
+                "distance": 960,
+                "line": "二号线"
+            },
+            {
+                "name": "车公庄西",
+                "distance": 887,
+                "line": "六号线"
+            },
+            {
+                "name": "平安里",
+                "distance": 1443,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "阜成门": {
+        "neighbors": [
+            {
+                "name": "车公庄",
+                "distance": 960,
+                "line": "二号线"
+            },
+            {
+                "name": "复兴门",
+                "distance": 1832,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "长椿街": {
+        "neighbors": [
+            {
+                "name": "复兴门",
+                "distance": 1234,
+                "line": "二号线"
+            },
+            {
+                "name": "宣武门",
+                "distance": 929,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "宣武门": {
+        "neighbors": [
+            {
+                "name": "长椿街",
+                "distance": 929,
+                "line": "二号线"
+            },
+            {
+                "name": "和平门",
+                "distance": 851,
+                "line": "二号线"
+            },
+            {
+                "name": "西单",
+                "distance": 815,
+                "line": "四号线"
+            },
+            {
+                "name": "菜市口",
+                "distance": 1152,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "和平门": {
+        "neighbors": [
+            {
+                "name": "宣武门",
+                "distance": 851,
+                "line": "二号线"
+            },
+            {
+                "name": "前门",
+                "distance": 1171,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "前门": {
+        "neighbors": [
+            {
+                "name": "和平门",
+                "distance": 1171,
+                "line": "二号线"
+            },
+            {
+                "name": "崇文门",
+                "distance": 1634,
+                "line": "二号线"
+            },
+            {
+                "name": "王府井",
+                "distance": 1857,
+                "line": "八号线"
+            },
+            {
+                "name": "珠市口",
+                "distance": 1085,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "崇文门": {
+        "neighbors": [
+            {
+                "name": "前门",
+                "distance": 1634,
+                "line": "二号线"
+            },
+            {
+                "name": "北京站",
+                "distance": 1023,
+                "line": "二号线"
+            },
+            {
+                "name": "东单",
+                "distance": 821,
+                "line": "五号线"
+            },
+            {
+                "name": "磁器口",
+                "distance": 876,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "北京站": {
+        "neighbors": [
+            {
+                "name": "崇文门",
+                "distance": 1023,
+                "line": "二号线"
+            },
+            {
+                "name": "建国门",
+                "distance": 945,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "朝阳门": {
+        "neighbors": [
+            {
+                "name": "建国门",
+                "distance": 1763,
+                "line": "二号线"
+            },
+            {
+                "name": "东四十条",
+                "distance": 1027,
+                "line": "二号线"
+            },
+            {
+                "name": "东四",
+                "distance": 1399,
+                "line": "六号线"
+            },
+            {
+                "name": "东大桥",
+                "distance": 1668,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "东四十条": {
+        "neighbors": [
+            {
+                "name": "朝阳门",
+                "distance": 1027,
+                "line": "二号线"
+            },
+            {
+                "name": "东直门",
+                "distance": 824,
+                "line": "二号线"
+            },
+            {
+                "name": "工人体育场",
+                "distance": 1269,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "东直门": {
+        "neighbors": [
+            {
+                "name": "东四十条",
+                "distance": 824,
+                "line": "二号线"
+            },
+            {
+                "name": "雍和宫",
+                "distance": 2228,
+                "line": "二号线"
+            },
+            {
+                "name": "柳芳",
+                "distance": 1769,
+                "line": "十三号线"
+            },
+            {
+                "name": "北新桥",
+                "distance": 1622,
+                "line": "首都机场线"
+            },
+            {
+                "name": "三元桥",
+                "distance": 3022,
+                "line": "首都机场线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "雍和宫": {
+        "neighbors": [
+            {
+                "name": "东直门",
+                "distance": 2228,
+                "line": "二号线"
+            },
+            {
+                "name": "安定门",
+                "distance": 794,
+                "line": "二号线"
+            },
+            {
+                "name": "和平里北街",
+                "distance": 1151,
+                "line": "五号线"
+            },
+            {
+                "name": "北新桥",
+                "distance": 866,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "安定门": {
+        "neighbors": [
+            {
+                "name": "雍和宫",
+                "distance": 794,
+                "line": "二号线"
+            },
+            {
+                "name": "鼓楼大街",
+                "distance": 1237,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "鼓楼大街": {
+        "neighbors": [
+            {
+                "name": "安定门",
+                "distance": 1237,
+                "line": "二号线"
+            },
+            {
+                "name": "积水潭",
+                "distance": 1766,
+                "line": "二号线"
+            },
+            {
+                "name": "安德里北街",
+                "distance": 1083,
+                "line": "八号线"
+            },
+            {
+                "name": "什刹海",
+                "distance": 1188,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "积水潭": {
+        "neighbors": [
+            {
+                "name": "鼓楼大街",
+                "distance": 1766,
+                "line": "二号线"
+            },
+            {
+                "name": "西直门",
+                "distance": 1899,
+                "line": "二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "安河桥北": {
+        "neighbors": [
+            {
+                "name": "北宫门",
+                "distance": 1363,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北宫门": {
+        "neighbors": [
+            {
+                "name": "安河桥北",
+                "distance": 1363,
+                "line": "四号线"
+            },
+            {
+                "name": "西苑",
+                "distance": 1251,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西苑": {
+        "neighbors": [
+            {
+                "name": "北宫门",
+                "distance": 1251,
+                "line": "四号线"
+            },
+            {
+                "name": "圆明园",
+                "distance": 1672,
+                "line": "四号线"
+            },
+            {
+                "name": "农大南路",
+                "distance": 2690,
+                "line": "十六号线"
+            },
+            {
+                "name": "万泉河桥",
+                "distance": 1980,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "圆明园": {
+        "neighbors": [
+            {
+                "name": "西苑",
+                "distance": 1672,
+                "line": "四号线"
+            },
+            {
+                "name": "北京大学东门",
+                "distance": 1295,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北京大学东门": {
+        "neighbors": [
+            {
+                "name": "圆明园",
+                "distance": 1295,
+                "line": "四号线"
+            },
+            {
+                "name": "中关村",
+                "distance": 887,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "中关村": {
+        "neighbors": [
+            {
+                "name": "北京大学东门",
+                "distance": 887,
+                "line": "四号线"
+            },
+            {
+                "name": "海淀黄庄",
+                "distance": 900,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "海淀黄庄": {
+        "neighbors": [
+            {
+                "name": "中关村",
+                "distance": 900,
+                "line": "四号线"
+            },
+            {
+                "name": "人民大学",
+                "distance": 1063,
+                "line": "四号线"
+            },
+            {
+                "name": "苏州街",
+                "distance": 950,
+                "line": "十号线"
+            },
+            {
+                "name": "知春里",
+                "distance": 975,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "人民大学": {
+        "neighbors": [
+            {
+                "name": "海淀黄庄",
+                "distance": 1063,
+                "line": "四号线"
+            },
+            {
+                "name": "魏公村",
+                "distance": 1051,
+                "line": "四号线"
+            },
+            {
+                "name": "苏州桥",
+                "distance": 1579,
+                "line": "十二号线"
+            },
+            {
+                "name": "大钟寺",
+                "distance": 1722,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "魏公村": {
+        "neighbors": [
+            {
+                "name": "人民大学",
+                "distance": 1051,
+                "line": "四号线"
+            },
+            {
+                "name": "国家图书馆",
+                "distance": 1658,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "国家图书馆": {
+        "neighbors": [
+            {
+                "name": "魏公村",
+                "distance": 1658,
+                "line": "四号线"
+            },
+            {
+                "name": "动物园",
+                "distance": 1517,
+                "line": "四号线"
+            },
+            {
+                "name": "白石桥南",
+                "distance": 1096,
+                "line": "九号线"
+            },
+            {
+                "name": "万寿寺",
+                "distance": 1721,
+                "line": "十六号线"
+            },
+            {
+                "name": "二里沟",
+                "distance": 1589,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "动物园": {
+        "neighbors": [
+            {
+                "name": "国家图书馆",
+                "distance": 1517,
+                "line": "四号线"
+            },
+            {
+                "name": "西直门",
+                "distance": 1441,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "新街口": {
+        "neighbors": [
+            {
+                "name": "西直门",
+                "distance": 1025,
+                "line": "四号线"
+            },
+            {
+                "name": "平安里",
+                "distance": 1100,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "平安里": {
+        "neighbors": [
+            {
+                "name": "新街口",
+                "distance": 1100,
+                "line": "四号线"
+            },
+            {
+                "name": "西四",
+                "distance": 1100,
+                "line": "四号线"
+            },
+            {
+                "name": "车公庄",
+                "distance": 1443,
+                "line": "六号线"
+            },
+            {
+                "name": "北海北",
+                "distance": 1321,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "西四": {
+        "neighbors": [
+            {
+                "name": "平安里",
+                "distance": 1100,
+                "line": "四号线"
+            },
+            {
+                "name": "灵境胡同",
+                "distance": 869,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "灵境胡同": {
+        "neighbors": [
+            {
+                "name": "西四",
+                "distance": 869,
+                "line": "四号线"
+            },
+            {
+                "name": "西单",
+                "distance": 1011,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "菜市口": {
+        "neighbors": [
+            {
+                "name": "宣武门",
+                "distance": 1152,
+                "line": "四号线"
+            },
+            {
+                "name": "陶然亭",
+                "distance": 1200,
+                "line": "四号线"
+            },
+            {
+                "name": "广安门内",
+                "distance": 1374,
+                "line": "七号线"
+            },
+            {
+                "name": "虎坊桥",
+                "distance": 885,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "陶然亭": {
+        "neighbors": [
+            {
+                "name": "菜市口",
+                "distance": 1200,
+                "line": "四号线"
+            },
+            {
+                "name": "北京南站",
+                "distance": 1643,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北京南站": {
+        "neighbors": [
+            {
+                "name": "陶然亭",
+                "distance": 1643,
+                "line": "四号线"
+            },
+            {
+                "name": "马家堡",
+                "distance": 1480,
+                "line": "四号线"
+            },
+            {
+                "name": "景风门",
+                "distance": 1164,
+                "line": "十四号线"
+            },
+            {
+                "name": "永定门外",
+                "distance": 887,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "马家堡": {
+        "neighbors": [
+            {
+                "name": "北京南站",
+                "distance": 1480,
+                "line": "四号线"
+            },
+            {
+                "name": "角门西",
+                "distance": 827,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "角门西": {
+        "neighbors": [
+            {
+                "name": "马家堡",
+                "distance": 827,
+                "line": "四号线"
+            },
+            {
+                "name": "公益西桥",
+                "distance": 989,
+                "line": "四号线"
+            },
+            {
+                "name": "角门东",
+                "distance": 1254,
+                "line": "十号线"
+            },
+            {
+                "name": "草桥",
+                "distance": 1688,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "公益西桥": {
+        "neighbors": [
+            {
+                "name": "角门西",
+                "distance": 989,
+                "line": "四号线"
+            },
+            {
+                "name": "新宫",
+                "distance": 2798,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "新宫": {
+        "neighbors": [
+            {
+                "name": "公益西桥",
+                "distance": 2798,
+                "line": "四号线"
+            },
+            {
+                "name": "西红门",
+                "distance": 5102,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西红门": {
+        "neighbors": [
+            {
+                "name": "新宫",
+                "distance": 5102,
+                "line": "四号线"
+            },
+            {
+                "name": "高米店北",
+                "distance": 1810,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "高米店北": {
+        "neighbors": [
+            {
+                "name": "西红门",
+                "distance": 1810,
+                "line": "四号线"
+            },
+            {
+                "name": "高米店南",
+                "distance": 1128,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "高米店南": {
+        "neighbors": [
+            {
+                "name": "高米店北",
+                "distance": 1128,
+                "line": "四号线"
+            },
+            {
+                "name": "枣园",
+                "distance": 1096,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "枣园": {
+        "neighbors": [
+            {
+                "name": "高米店南",
+                "distance": 1096,
+                "line": "四号线"
+            },
+            {
+                "name": "清源路",
+                "distance": 1200,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "清源路": {
+        "neighbors": [
+            {
+                "name": "枣园",
+                "distance": 1200,
+                "line": "四号线"
+            },
+            {
+                "name": "黄村西大街",
+                "distance": 1214,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "黄村西大街": {
+        "neighbors": [
+            {
+                "name": "清源路",
+                "distance": 1214,
+                "line": "四号线"
+            },
+            {
+                "name": "黄村火车站",
+                "distance": 987,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "黄村火车站": {
+        "neighbors": [
+            {
+                "name": "黄村西大街",
+                "distance": 987,
+                "line": "四号线"
+            },
+            {
+                "name": "义和庄",
+                "distance": 2035,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "义和庄": {
+        "neighbors": [
+            {
+                "name": "黄村火车站",
+                "distance": 2035,
+                "line": "四号线"
+            },
+            {
+                "name": "生物医药基地",
+                "distance": 2918,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "生物医药基地": {
+        "neighbors": [
+            {
+                "name": "义和庄",
+                "distance": 2918,
+                "line": "四号线"
+            },
+            {
+                "name": "天宫院",
+                "distance": 1811,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天宫院": {
+        "neighbors": [
+            {
+                "name": "生物医药基地",
+                "distance": 1811,
+                "line": "四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天通苑北": {
+        "neighbors": [
+            {
+                "name": "天通苑",
+                "distance": 939,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天通苑": {
+        "neighbors": [
+            {
+                "name": "天通苑北",
+                "distance": 939,
+                "line": "五号线"
+            },
+            {
+                "name": "天通苑南",
+                "distance": 965,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天通苑南": {
+        "neighbors": [
+            {
+                "name": "天通苑",
+                "distance": 965,
+                "line": "五号线"
+            },
+            {
+                "name": "立水桥",
+                "distance": 1544,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "立水桥": {
+        "neighbors": [
+            {
+                "name": "天通苑南",
+                "distance": 1544,
+                "line": "五号线"
+            },
+            {
+                "name": "立水桥南",
+                "distance": 1305,
+                "line": "五号线"
+            },
+            {
+                "name": "霍营",
+                "distance": 4785,
+                "line": "十三号线"
+            },
+            {
+                "name": "北苑",
+                "distance": 2272,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "立水桥南": {
+        "neighbors": [
+            {
+                "name": "立水桥",
+                "distance": 1305,
+                "line": "五号线"
+            },
+            {
+                "name": "北苑路北",
+                "distance": 1286,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北苑路北": {
+        "neighbors": [
+            {
+                "name": "立水桥南",
+                "distance": 1286,
+                "line": "五号线"
+            },
+            {
+                "name": "大屯路东",
+                "distance": 3000,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大屯路东": {
+        "neighbors": [
+            {
+                "name": "北苑路北",
+                "distance": 3000,
+                "line": "五号线"
+            },
+            {
+                "name": "惠新西街北口",
+                "distance": 1838,
+                "line": "五号线"
+            },
+            {
+                "name": "安立路",
+                "distance": 938,
+                "line": "十五号线"
+            },
+            {
+                "name": "关庄",
+                "distance": 1087,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "惠新西街北口": {
+        "neighbors": [
+            {
+                "name": "大屯路东",
+                "distance": 1838,
+                "line": "五号线"
+            },
+            {
+                "name": "惠新西街南口",
+                "distance": 1122,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "惠新西街南口": {
+        "neighbors": [
+            {
+                "name": "惠新西街北口",
+                "distance": 1122,
+                "line": "五号线"
+            },
+            {
+                "name": "和平西桥",
+                "distance": 1025,
+                "line": "五号线"
+            },
+            {
+                "name": "安贞门",
+                "distance": 982,
+                "line": "十号线"
+            },
+            {
+                "name": "芍药居",
+                "distance": 1712,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "和平西桥": {
+        "neighbors": [
+            {
+                "name": "惠新西街南口",
+                "distance": 1025,
+                "line": "五号线"
+            },
+            {
+                "name": "和平里北街",
+                "distance": 1059,
+                "line": "五号线"
+            },
+            {
+                "name": "安贞桥",
+                "distance": 860,
+                "line": "十二号线"
+            },
+            {
+                "name": "光熙门",
+                "distance": 1031,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "和平里北街": {
+        "neighbors": [
+            {
+                "name": "和平西桥",
+                "distance": 1059,
+                "line": "五号线"
+            },
+            {
+                "name": "雍和宫",
+                "distance": 1151,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北新桥": {
+        "neighbors": [
+            {
+                "name": "雍和宫",
+                "distance": 866,
+                "line": "五号线"
+            },
+            {
+                "name": "张自忠路",
+                "distance": 791,
+                "line": "五号线"
+            },
+            {
+                "name": "东直门",
+                "distance": 1622,
+                "line": "首都机场线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "张自忠路": {
+        "neighbors": [
+            {
+                "name": "北新桥",
+                "distance": 791,
+                "line": "五号线"
+            },
+            {
+                "name": "东四",
+                "distance": 1016,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东四": {
+        "neighbors": [
+            {
+                "name": "张自忠路",
+                "distance": 1016,
+                "line": "五号线"
+            },
+            {
+                "name": "灯市口",
+                "distance": 848,
+                "line": "五号线"
+            },
+            {
+                "name": "南锣鼓巷",
+                "distance": 1937,
+                "line": "六号线"
+            },
+            {
+                "name": "朝阳门",
+                "distance": 1399,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "灯市口": {
+        "neighbors": [
+            {
+                "name": "东四",
+                "distance": 848,
+                "line": "五号线"
+            },
+            {
+                "name": "东单",
+                "distance": 945,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "磁器口": {
+        "neighbors": [
+            {
+                "name": "崇文门",
+                "distance": 876,
+                "line": "五号线"
+            },
+            {
+                "name": "天坛东门",
+                "distance": 1183,
+                "line": "五号线"
+            },
+            {
+                "name": "桥湾",
+                "distance": 1016,
+                "line": "七号线"
+            },
+            {
+                "name": "广渠门内",
+                "distance": 1138,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "天坛东门": {
+        "neighbors": [
+            {
+                "name": "磁器口",
+                "distance": 1183,
+                "line": "五号线"
+            },
+            {
+                "name": "蒲黄榆",
+                "distance": 1900,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "蒲黄榆": {
+        "neighbors": [
+            {
+                "name": "天坛东门",
+                "distance": 1900,
+                "line": "五号线"
+            },
+            {
+                "name": "刘家窑",
+                "distance": 905,
+                "line": "五号线"
+            },
+            {
+                "name": "景泰",
+                "distance": 1025,
+                "line": "十四号线"
+            },
+            {
+                "name": "方庄",
+                "distance": 1486,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "刘家窑": {
+        "neighbors": [
+            {
+                "name": "蒲黄榆",
+                "distance": 905,
+                "line": "五号线"
+            },
+            {
+                "name": "宋家庄",
+                "distance": 1670,
+                "line": "五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "宋家庄": {
+        "neighbors": [
+            {
+                "name": "刘家窑",
+                "distance": 1670,
+                "line": "五号线"
+            },
+            {
+                "name": "成寿寺",
+                "distance": 1677,
+                "line": "十号线"
+            },
+            {
+                "name": "石榴庄",
+                "distance": 1269,
+                "line": "十号线"
+            },
+            {
+                "name": "肖村",
+                "distance": 2631,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "金安桥": {
+        "neighbors": [
+            {
+                "name": "苹果园",
+                "distance": 1438,
+                "line": "六号线"
+            },
+            {
+                "name": "模式口",
+                "distance": 1366,
+                "line": "十一号线"
+            },
+            {
+                "name": "北辛安",
+                "distance": 850,
+                "line": "十一号线"
+            },
+            {
+                "name": "四道桥",
+                "distance": 2736,
+                "line": "s1线"
+            },
+            {
+                "name": "苹果园",
+                "distance": 1419,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "苹果园": {
+        "neighbors": [
+            {
+                "name": "金安桥",
+                "distance": 1438,
+                "line": "六号线"
+            },
+            {
+                "name": "杨庄",
+                "distance": 839,
+                "line": "六号线"
+            },
+            {
+                "name": "金安桥",
+                "distance": 1419,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "杨庄": {
+        "neighbors": [
+            {
+                "name": "苹果园",
+                "distance": 839,
+                "line": "六号线"
+            },
+            {
+                "name": "西黄村",
+                "distance": 1792,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西黄村": {
+        "neighbors": [
+            {
+                "name": "杨庄",
+                "distance": 1792,
+                "line": "六号线"
+            },
+            {
+                "name": "廖公庄",
+                "distance": 1794,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "廖公庄": {
+        "neighbors": [
+            {
+                "name": "西黄村",
+                "distance": 1794,
+                "line": "六号线"
+            },
+            {
+                "name": "田村",
+                "distance": 2276,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "田村": {
+        "neighbors": [
+            {
+                "name": "廖公庄",
+                "distance": 2276,
+                "line": "六号线"
+            },
+            {
+                "name": "海淀五路居",
+                "distance": 2140,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "海淀五路居": {
+        "neighbors": [
+            {
+                "name": "田村",
+                "distance": 2140,
+                "line": "六号线"
+            },
+            {
+                "name": "慈寿寺",
+                "distance": 1508,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "慈寿寺": {
+        "neighbors": [
+            {
+                "name": "海淀五路居",
+                "distance": 1508,
+                "line": "六号线"
+            },
+            {
+                "name": "花园桥",
+                "distance": 1431,
+                "line": "六号线"
+            },
+            {
+                "name": "西钓鱼台",
+                "distance": 1214,
+                "line": "十号线"
+            },
+            {
+                "name": "车道沟",
+                "distance": 1590,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "花园桥": {
+        "neighbors": [
+            {
+                "name": "慈寿寺",
+                "distance": 1431,
+                "line": "六号线"
+            },
+            {
+                "name": "白石桥南",
+                "distance": 1166,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "白石桥南": {
+        "neighbors": [
+            {
+                "name": "花园桥",
+                "distance": 1166,
+                "line": "六号线"
+            },
+            {
+                "name": "二里沟",
+                "distance": 777,
+                "line": "六号线"
+            },
+            {
+                "name": "国家图书馆",
+                "distance": 1096,
+                "line": "九号线"
+            },
+            {
+                "name": "白堆子",
+                "distance": 1044,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "二里沟": {
+        "neighbors": [
+            {
+                "name": "白石桥南",
+                "distance": 777,
+                "line": "六号线"
+            },
+            {
+                "name": "车公庄西",
+                "distance": 888,
+                "line": "六号线"
+            },
+            {
+                "name": "国家图书馆",
+                "distance": 1589,
+                "line": "十六号线"
+            },
+            {
+                "name": "甘家口",
+                "distance": 1046,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "车公庄西": {
+        "neighbors": [
+            {
+                "name": "二里沟",
+                "distance": 888,
+                "line": "六号线"
+            },
+            {
+                "name": "车公庄",
+                "distance": 887,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北海北": {
+        "neighbors": [
+            {
+                "name": "平安里",
+                "distance": 1321,
+                "line": "六号线"
+            },
+            {
+                "name": "南锣鼓巷",
+                "distance": 1349,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "南锣鼓巷": {
+        "neighbors": [
+            {
+                "name": "北海北",
+                "distance": 1349,
+                "line": "六号线"
+            },
+            {
+                "name": "东四",
+                "distance": 1937,
+                "line": "六号线"
+            },
+            {
+                "name": "什刹海",
+                "distance": 902,
+                "line": "八号线"
+            },
+            {
+                "name": "中国美术馆",
+                "distance": 1437,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "东大桥": {
+        "neighbors": [
+            {
+                "name": "朝阳门",
+                "distance": 1668,
+                "line": "六号线"
+            },
+            {
+                "name": "呼家楼",
+                "distance": 845,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "呼家楼": {
+        "neighbors": [
+            {
+                "name": "东大桥",
+                "distance": 845,
+                "line": "六号线"
+            },
+            {
+                "name": "金台路",
+                "distance": 1450,
+                "line": "六号线"
+            },
+            {
+                "name": "团结湖",
+                "distance": 1149,
+                "line": "十号线"
+            },
+            {
+                "name": "金台夕照",
+                "distance": 734,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "金台路": {
+        "neighbors": [
+            {
+                "name": "呼家楼",
+                "distance": 1450,
+                "line": "六号线"
+            },
+            {
+                "name": "十里堡",
+                "distance": 2036,
+                "line": "六号线"
+            },
+            {
+                "name": "大望路",
+                "distance": 1602,
+                "line": "十四号线"
+            },
+            {
+                "name": "朝阳公园",
+                "distance": 1085,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "十里堡": {
+        "neighbors": [
+            {
+                "name": "金台路",
+                "distance": 2036,
+                "line": "六号线"
+            },
+            {
+                "name": "青年路",
+                "distance": 1282,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "青年路": {
+        "neighbors": [
+            {
+                "name": "十里堡",
+                "distance": 1282,
+                "line": "六号线"
+            },
+            {
+                "name": "褡裢坡",
+                "distance": 3999,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "褡裢坡": {
+        "neighbors": [
+            {
+                "name": "青年路",
+                "distance": 3999,
+                "line": "六号线"
+            },
+            {
+                "name": "黄渠",
+                "distance": 1238,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "黄渠": {
+        "neighbors": [
+            {
+                "name": "褡裢坡",
+                "distance": 1238,
+                "line": "六号线"
+            },
+            {
+                "name": "常营",
+                "distance": 1854,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "常营": {
+        "neighbors": [
+            {
+                "name": "黄渠",
+                "distance": 1854,
+                "line": "六号线"
+            },
+            {
+                "name": "草房",
+                "distance": 1405,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "草房": {
+        "neighbors": [
+            {
+                "name": "常营",
+                "distance": 1405,
+                "line": "六号线"
+            },
+            {
+                "name": "物资学院路",
+                "distance": 2115,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "物资学院路": {
+        "neighbors": [
+            {
+                "name": "草房",
+                "distance": 2115,
+                "line": "六号线"
+            },
+            {
+                "name": "通州北关",
+                "distance": 2557,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "通州北关": {
+        "neighbors": [
+            {
+                "name": "物资学院路",
+                "distance": 2557,
+                "line": "六号线"
+            },
+            {
+                "name": "北运河西",
+                "distance": 3011,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北运河西": {
+        "neighbors": [
+            {
+                "name": "通州北关",
+                "distance": 3011,
+                "line": "六号线"
+            },
+            {
+                "name": "北运河东",
+                "distance": 1599,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北运河东": {
+        "neighbors": [
+            {
+                "name": "北运河西",
+                "distance": 1599,
+                "line": "六号线"
+            },
+            {
+                "name": "郝家府",
+                "distance": 929,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "郝家府": {
+        "neighbors": [
+            {
+                "name": "北运河东",
+                "distance": 929,
+                "line": "六号线"
+            },
+            {
+                "name": "东夏园",
+                "distance": 1346,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东夏园": {
+        "neighbors": [
+            {
+                "name": "郝家府",
+                "distance": 1346,
+                "line": "六号线"
+            },
+            {
+                "name": "潞城",
+                "distance": 1194,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "潞城": {
+        "neighbors": [
+            {
+                "name": "东夏园",
+                "distance": 1194,
+                "line": "六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北京西站": {
+        "neighbors": [
+            {
+                "name": "湾子",
+                "distance": 935,
+                "line": "七号线"
+            },
+            {
+                "name": "军事博物馆",
+                "distance": 1398,
+                "line": "九号线"
+            },
+            {
+                "name": "六里桥东",
+                "distance": 1170,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "湾子": {
+        "neighbors": [
+            {
+                "name": "北京西站",
+                "distance": 935,
+                "line": "七号线"
+            },
+            {
+                "name": "达官营",
+                "distance": 734,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "达官营": {
+        "neighbors": [
+            {
+                "name": "湾子",
+                "distance": 734,
+                "line": "七号线"
+            },
+            {
+                "name": "广安门内",
+                "distance": 1874,
+                "line": "七号线"
+            },
+            {
+                "name": "木樨地",
+                "distance": 2004,
+                "line": "十六号线"
+            },
+            {
+                "name": "红莲南路",
+                "distance": 1552,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "广安门内": {
+        "neighbors": [
+            {
+                "name": "达官营",
+                "distance": 1874,
+                "line": "七号线"
+            },
+            {
+                "name": "菜市口",
+                "distance": 1374,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "虎坊桥": {
+        "neighbors": [
+            {
+                "name": "菜市口",
+                "distance": 885,
+                "line": "七号线"
+            },
+            {
+                "name": "珠市口",
+                "distance": 1205,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "珠市口": {
+        "neighbors": [
+            {
+                "name": "虎坊桥",
+                "distance": 1205,
+                "line": "七号线"
+            },
+            {
+                "name": "桥湾",
+                "distance": 869,
+                "line": "七号线"
+            },
+            {
+                "name": "前门",
+                "distance": 1085,
+                "line": "八号线"
+            },
+            {
+                "name": "天桥",
+                "distance": 881,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "桥湾": {
+        "neighbors": [
+            {
+                "name": "珠市口",
+                "distance": 869,
+                "line": "七号线"
+            },
+            {
+                "name": "磁器口",
+                "distance": 1016,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "广渠门内": {
+        "neighbors": [
+            {
+                "name": "磁器口",
+                "distance": 1138,
+                "line": "七号线"
+            },
+            {
+                "name": "广渠门外",
+                "distance": 1332,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "广渠门外": {
+        "neighbors": [
+            {
+                "name": "广渠门内",
+                "distance": 1332,
+                "line": "七号线"
+            },
+            {
+                "name": "双井",
+                "distance": 1241,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "双井": {
+        "neighbors": [
+            {
+                "name": "广渠门外",
+                "distance": 1241,
+                "line": "七号线"
+            },
+            {
+                "name": "九龙山",
+                "distance": 1311,
+                "line": "七号线"
+            },
+            {
+                "name": "国贸",
+                "distance": 1759,
+                "line": "十号线"
+            },
+            {
+                "name": "劲松",
+                "distance": 1033,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "九龙山": {
+        "neighbors": [
+            {
+                "name": "双井",
+                "distance": 1311,
+                "line": "七号线"
+            },
+            {
+                "name": "大郊亭",
+                "distance": 781,
+                "line": "七号线"
+            },
+            {
+                "name": "平乐园",
+                "distance": 897,
+                "line": "十四号线"
+            },
+            {
+                "name": "大望路",
+                "distance": 1780,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "大郊亭": {
+        "neighbors": [
+            {
+                "name": "九龙山",
+                "distance": 781,
+                "line": "七号线"
+            },
+            {
+                "name": "百子湾",
+                "distance": 865,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "百子湾": {
+        "neighbors": [
+            {
+                "name": "大郊亭",
+                "distance": 865,
+                "line": "七号线"
+            },
+            {
+                "name": "化工",
+                "distance": 903,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "化工": {
+        "neighbors": [
+            {
+                "name": "百子湾",
+                "distance": 903,
+                "line": "七号线"
+            },
+            {
+                "name": "南楼梓庄",
+                "distance": 1464,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "南楼梓庄": {
+        "neighbors": [
+            {
+                "name": "化工",
+                "distance": 1464,
+                "line": "七号线"
+            },
+            {
+                "name": "欢乐谷景区",
+                "distance": 906,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "欢乐谷景区": {
+        "neighbors": [
+            {
+                "name": "南楼梓庄",
+                "distance": 906,
+                "line": "七号线"
+            },
+            {
+                "name": "垡头",
+                "distance": 1679,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "垡头": {
+        "neighbors": [
+            {
+                "name": "欢乐谷景区",
+                "distance": 1679,
+                "line": "七号线"
+            },
+            {
+                "name": "双合",
+                "distance": 1304,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "双合": {
+        "neighbors": [
+            {
+                "name": "垡头",
+                "distance": 1304,
+                "line": "七号线"
+            },
+            {
+                "name": "焦化厂",
+                "distance": 1021,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "焦化厂": {
+        "neighbors": [
+            {
+                "name": "双合",
+                "distance": 1021,
+                "line": "七号线"
+            },
+            {
+                "name": "黄厂",
+                "distance": 1678,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "黄厂": {
+        "neighbors": [
+            {
+                "name": "焦化厂",
+                "distance": 1678,
+                "line": "七号线"
+            },
+            {
+                "name": "郎辛庄",
+                "distance": 1752,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "郎辛庄": {
+        "neighbors": [
+            {
+                "name": "黄厂",
+                "distance": 1752,
+                "line": "七号线"
+            },
+            {
+                "name": "黑庄户",
+                "distance": 2517,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "黑庄户": {
+        "neighbors": [
+            {
+                "name": "郎辛庄",
+                "distance": 2517,
+                "line": "七号线"
+            },
+            {
+                "name": "万盛西",
+                "distance": 2961,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "万盛西": {
+        "neighbors": [
+            {
+                "name": "黑庄户",
+                "distance": 2961,
+                "line": "七号线"
+            },
+            {
+                "name": "万盛东",
+                "distance": 2110,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "万盛东": {
+        "neighbors": [
+            {
+                "name": "万盛西",
+                "distance": 2110,
+                "line": "七号线"
+            },
+            {
+                "name": "群芳",
+                "distance": 1160,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "群芳": {
+        "neighbors": [
+            {
+                "name": "万盛东",
+                "distance": 1160,
+                "line": "七号线"
+            },
+            {
+                "name": "高楼金",
+                "distance": 1195,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "高楼金": {
+        "neighbors": [
+            {
+                "name": "群芳",
+                "distance": 1195,
+                "line": "七号线"
+            },
+            {
+                "name": "花庄",
+                "distance": 1425,
+                "line": "七号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "朱辛庄": {
+        "neighbors": [
+            {
+                "name": "育知路",
+                "distance": 2318,
+                "line": "八号线"
+            },
+            {
+                "name": "巩华城",
+                "distance": 3799,
+                "line": "昌平线"
+            },
+            {
+                "name": "生命科学园",
+                "distance": 2367,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "育知路": {
+        "neighbors": [
+            {
+                "name": "朱辛庄",
+                "distance": 2318,
+                "line": "八号线"
+            },
+            {
+                "name": "平西府",
+                "distance": 1985,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "平西府": {
+        "neighbors": [
+            {
+                "name": "育知路",
+                "distance": 1985,
+                "line": "八号线"
+            },
+            {
+                "name": "回龙观东大街",
+                "distance": 2017,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "回龙观东大街": {
+        "neighbors": [
+            {
+                "name": "平西府",
+                "distance": 2017,
+                "line": "八号线"
+            },
+            {
+                "name": "霍营",
+                "distance": 1114,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "霍营": {
+        "neighbors": [
+            {
+                "name": "回龙观东大街",
+                "distance": 1114,
+                "line": "八号线"
+            },
+            {
+                "name": "育新",
+                "distance": 1894,
+                "line": "八号线"
+            },
+            {
+                "name": "回龙观",
+                "distance": 2110,
+                "line": "十三号线"
+            },
+            {
+                "name": "立水桥",
+                "distance": 4785,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "育新": {
+        "neighbors": [
+            {
+                "name": "霍营",
+                "distance": 1894,
+                "line": "八号线"
+            },
+            {
+                "name": "西小口",
+                "distance": 1543,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西小口": {
+        "neighbors": [
+            {
+                "name": "育新",
+                "distance": 1543,
+                "line": "八号线"
+            },
+            {
+                "name": "永泰庄",
+                "distance": 1041,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "永泰庄": {
+        "neighbors": [
+            {
+                "name": "西小口",
+                "distance": 1041,
+                "line": "八号线"
+            },
+            {
+                "name": "林萃桥",
+                "distance": 2553,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "林萃桥": {
+        "neighbors": [
+            {
+                "name": "永泰庄",
+                "distance": 2553,
+                "line": "八号线"
+            },
+            {
+                "name": "森林公园南门",
+                "distance": 2555,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "森林公园南门": {
+        "neighbors": [
+            {
+                "name": "林萃桥",
+                "distance": 2555,
+                "line": "八号线"
+            },
+            {
+                "name": "奥林匹克公园",
+                "distance": 1016,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "奥林匹克公园": {
+        "neighbors": [
+            {
+                "name": "森林公园南门",
+                "distance": 1016,
+                "line": "八号线"
+            },
+            {
+                "name": "奥体中心",
+                "distance": 1667,
+                "line": "八号线"
+            },
+            {
+                "name": "北沙滩",
+                "distance": 1999,
+                "line": "十五号线"
+            },
+            {
+                "name": "安立路",
+                "distance": 1368,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "奥体中心": {
+        "neighbors": [
+            {
+                "name": "奥林匹克公园",
+                "distance": 1667,
+                "line": "八号线"
+            },
+            {
+                "name": "北土城",
+                "distance": 900,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北土城": {
+        "neighbors": [
+            {
+                "name": "奥体中心",
+                "distance": 900,
+                "line": "八号线"
+            },
+            {
+                "name": "安华桥",
+                "distance": 1009,
+                "line": "八号线"
+            },
+            {
+                "name": "健德门",
+                "distance": 1100,
+                "line": "十号线"
+            },
+            {
+                "name": "安贞门",
+                "distance": 1020,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "安华桥": {
+        "neighbors": [
+            {
+                "name": "北土城",
+                "distance": 1009,
+                "line": "八号线"
+            },
+            {
+                "name": "安德里北街",
+                "distance": 1274,
+                "line": "八号线"
+            },
+            {
+                "name": "马甸桥",
+                "distance": 1230,
+                "line": "十二号线"
+            },
+            {
+                "name": "安贞桥",
+                "distance": 966,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "安德里北街": {
+        "neighbors": [
+            {
+                "name": "安华桥",
+                "distance": 1274,
+                "line": "八号线"
+            },
+            {
+                "name": "鼓楼大街",
+                "distance": 1083,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "什刹海": {
+        "neighbors": [
+            {
+                "name": "鼓楼大街",
+                "distance": 1188,
+                "line": "八号线"
+            },
+            {
+                "name": "南锣鼓巷",
+                "distance": 902,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "中国美术馆": {
+        "neighbors": [
+            {
+                "name": "南锣鼓巷",
+                "distance": 1437,
+                "line": "八号线"
+            },
+            {
+                "name": "金鱼胡同",
+                "distance": 873,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "金鱼胡同": {
+        "neighbors": [
+            {
+                "name": "中国美术馆",
+                "distance": 873,
+                "line": "八号线"
+            },
+            {
+                "name": "王府井",
+                "distance": 762,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天桥": {
+        "neighbors": [
+            {
+                "name": "珠市口",
+                "distance": 881,
+                "line": "八号线"
+            },
+            {
+                "name": "永定门外",
+                "distance": 1800,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "永定门外": {
+        "neighbors": [
+            {
+                "name": "天桥",
+                "distance": 1800,
+                "line": "八号线"
+            },
+            {
+                "name": "木樨园",
+                "distance": 741,
+                "line": "八号线"
+            },
+            {
+                "name": "北京南站",
+                "distance": 887,
+                "line": "十四号线"
+            },
+            {
+                "name": "景泰",
+                "distance": 1119,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "木樨园": {
+        "neighbors": [
+            {
+                "name": "永定门外",
+                "distance": 741,
+                "line": "八号线"
+            },
+            {
+                "name": "海户屯",
+                "distance": 845,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "海户屯": {
+        "neighbors": [
+            {
+                "name": "木樨园",
+                "distance": 845,
+                "line": "八号线"
+            },
+            {
+                "name": "大红门南",
+                "distance": 1678,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大红门南": {
+        "neighbors": [
+            {
+                "name": "海户屯",
+                "distance": 1678,
+                "line": "八号线"
+            },
+            {
+                "name": "和义",
+                "distance": 2446,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "和义": {
+        "neighbors": [
+            {
+                "name": "大红门南",
+                "distance": 2446,
+                "line": "八号线"
+            },
+            {
+                "name": "东高地",
+                "distance": 1537,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东高地": {
+        "neighbors": [
+            {
+                "name": "和义",
+                "distance": 1537,
+                "line": "八号线"
+            },
+            {
+                "name": "火箭万源",
+                "distance": 1215,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "火箭万源": {
+        "neighbors": [
+            {
+                "name": "东高地",
+                "distance": 1215,
+                "line": "八号线"
+            },
+            {
+                "name": "五福堂",
+                "distance": 1684,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "五福堂": {
+        "neighbors": [
+            {
+                "name": "火箭万源",
+                "distance": 1684,
+                "line": "八号线"
+            },
+            {
+                "name": "德茂",
+                "distance": 2076,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "德茂": {
+        "neighbors": [
+            {
+                "name": "五福堂",
+                "distance": 2076,
+                "line": "八号线"
+            },
+            {
+                "name": "瀛海",
+                "distance": 1510,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "瀛海": {
+        "neighbors": [
+            {
+                "name": "德茂",
+                "distance": 1510,
+                "line": "八号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "白堆子": {
+        "neighbors": [
+            {
+                "name": "白石桥南",
+                "distance": 1044,
+                "line": "九号线"
+            },
+            {
+                "name": "军事博物馆",
+                "distance": 1912,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "六里桥东": {
+        "neighbors": [
+            {
+                "name": "北京西站",
+                "distance": 1170,
+                "line": "九号线"
+            },
+            {
+                "name": "六里桥",
+                "distance": 1309,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "六里桥": {
+        "neighbors": [
+            {
+                "name": "六里桥东",
+                "distance": 1309,
+                "line": "九号线"
+            },
+            {
+                "name": "七里庄",
+                "distance": 1778,
+                "line": "九号线"
+            },
+            {
+                "name": "西局",
+                "distance": 1584,
+                "line": "十号线"
+            },
+            {
+                "name": "莲花桥",
+                "distance": 2365,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "七里庄": {
+        "neighbors": [
+            {
+                "name": "六里桥",
+                "distance": 1778,
+                "line": "九号线"
+            },
+            {
+                "name": "丰台东大街",
+                "distance": 1325,
+                "line": "九号线"
+            },
+            {
+                "name": "大井",
+                "distance": 1579,
+                "line": "十四号线"
+            },
+            {
+                "name": "西局",
+                "distance": 845,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "丰台东大街": {
+        "neighbors": [
+            {
+                "name": "七里庄",
+                "distance": 1325,
+                "line": "九号线"
+            },
+            {
+                "name": "丰台南路",
+                "distance": 1585,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "丰台南路": {
+        "neighbors": [
+            {
+                "name": "丰台东大街",
+                "distance": 1585,
+                "line": "九号线"
+            },
+            {
+                "name": "科怡路",
+                "distance": 980,
+                "line": "九号线"
+            },
+            {
+                "name": "丰台站",
+                "distance": 1420,
+                "line": "十六号线"
+            },
+            {
+                "name": "富丰桥",
+                "distance": 1187,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "科怡路": {
+        "neighbors": [
+            {
+                "name": "丰台南路",
+                "distance": 980,
+                "line": "九号线"
+            },
+            {
+                "name": "丰台科技园",
+                "distance": 788,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "丰台科技园": {
+        "neighbors": [
+            {
+                "name": "科怡路",
+                "distance": 788,
+                "line": "九号线"
+            },
+            {
+                "name": "郭公庄",
+                "distance": 1347,
+                "line": "九号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "郭公庄": {
+        "neighbors": [
+            {
+                "name": "丰台科技园",
+                "distance": 1347,
+                "line": "九号线"
+            },
+            {
+                "name": "白盆窑",
+                "distance": 1138,
+                "line": "房山线"
+            },
+            {
+                "name": "大葆台",
+                "distance": 1405,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "巴沟": {
+        "neighbors": [
+            {
+                "name": "苏州街",
+                "distance": 1110,
+                "line": "十号线"
+            },
+            {
+                "name": "火器营",
+                "distance": 1441,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "苏州街": {
+        "neighbors": [
+            {
+                "name": "巴沟",
+                "distance": 1110,
+                "line": "十号线"
+            },
+            {
+                "name": "海淀黄庄",
+                "distance": 950,
+                "line": "十号线"
+            },
+            {
+                "name": "万泉河桥",
+                "distance": 1486,
+                "line": "十六号线"
+            },
+            {
+                "name": "苏州桥",
+                "distance": 1497,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "知春里": {
+        "neighbors": [
+            {
+                "name": "海淀黄庄",
+                "distance": 975,
+                "line": "十号线"
+            },
+            {
+                "name": "知春路",
+                "distance": 1058,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "知春路": {
+        "neighbors": [
+            {
+                "name": "知春里",
+                "distance": 1058,
+                "line": "十号线"
+            },
+            {
+                "name": "西土城",
+                "distance": 1101,
+                "line": "十号线"
+            },
+            {
+                "name": "大钟寺",
+                "distance": 1206,
+                "line": "十三号线"
+            },
+            {
+                "name": "五道口",
+                "distance": 1829,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "西土城": {
+        "neighbors": [
+            {
+                "name": "知春路",
+                "distance": 1101,
+                "line": "十号线"
+            },
+            {
+                "name": "牡丹园",
+                "distance": 1330,
+                "line": "十号线"
+            },
+            {
+                "name": "学院桥",
+                "distance": 1481,
+                "line": "昌平线"
+            },
+            {
+                "name": "蓟门桥",
+                "distance": 808,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "牡丹园": {
+        "neighbors": [
+            {
+                "name": "西土城",
+                "distance": 1330,
+                "line": "十号线"
+            },
+            {
+                "name": "健德门",
+                "distance": 973,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "健德门": {
+        "neighbors": [
+            {
+                "name": "牡丹园",
+                "distance": 973,
+                "line": "十号线"
+            },
+            {
+                "name": "北土城",
+                "distance": 1100,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "安贞门": {
+        "neighbors": [
+            {
+                "name": "北土城",
+                "distance": 1020,
+                "line": "十号线"
+            },
+            {
+                "name": "惠新西街南口",
+                "distance": 982,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "芍药居": {
+        "neighbors": [
+            {
+                "name": "惠新西街南口",
+                "distance": 1712,
+                "line": "十号线"
+            },
+            {
+                "name": "太阳宫",
+                "distance": 1003,
+                "line": "十号线"
+            },
+            {
+                "name": "望京西",
+                "distance": 2152,
+                "line": "十三号线"
+            },
+            {
+                "name": "光熙门",
+                "distance": 1110,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "太阳宫": {
+        "neighbors": [
+            {
+                "name": "芍药居",
+                "distance": 1003,
+                "line": "十号线"
+            },
+            {
+                "name": "三元桥",
+                "distance": 1759,
+                "line": "十号线"
+            },
+            {
+                "name": "西坝河",
+                "distance": 1207,
+                "line": "十七号线2"
+            },
+            {
+                "name": "红军营",
+                "distance": 7522,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": true
+    },
+    "三元桥": {
+        "neighbors": [
+            {
+                "name": "太阳宫",
+                "distance": 1759,
+                "line": "十号线"
+            },
+            {
+                "name": "亮马桥",
+                "distance": 1535,
+                "line": "十号线"
+            },
+            {
+                "name": "东直门",
+                "distance": 3022,
+                "line": "首都机场线"
+            },
+            {
+                "name": "3号航站楼",
+                "distance": 18322,
+                "line": "首都机场线"
+            },
+            {
+                "name": "西坝河",
+                "distance": 1775,
+                "line": "十二号线"
+            },
+            {
+                "name": "将台西",
+                "distance": 2311,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "亮马桥": {
+        "neighbors": [
+            {
+                "name": "三元桥",
+                "distance": 1535,
+                "line": "十号线"
+            },
+            {
+                "name": "农业展览馆",
+                "distance": 914,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "农业展览馆": {
+        "neighbors": [
+            {
+                "name": "亮马桥",
+                "distance": 914,
+                "line": "十号线"
+            },
+            {
+                "name": "团结湖",
+                "distance": 853,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "团结湖": {
+        "neighbors": [
+            {
+                "name": "农业展览馆",
+                "distance": 853,
+                "line": "十号线"
+            },
+            {
+                "name": "呼家楼",
+                "distance": 1149,
+                "line": "十号线"
+            },
+            {
+                "name": "工人体育场",
+                "distance": 934,
+                "line": "三号线"
+            },
+            {
+                "name": "朝阳公园",
+                "distance": 1757,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "金台夕照": {
+        "neighbors": [
+            {
+                "name": "呼家楼",
+                "distance": 734,
+                "line": "十号线"
+            },
+            {
+                "name": "国贸",
+                "distance": 835,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "劲松": {
+        "neighbors": [
+            {
+                "name": "双井",
+                "distance": 1033,
+                "line": "十号线"
+            },
+            {
+                "name": "潘家园",
+                "distance": 1021,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "潘家园": {
+        "neighbors": [
+            {
+                "name": "劲松",
+                "distance": 1021,
+                "line": "十号线"
+            },
+            {
+                "name": "十里河",
+                "distance": 1073,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "十里河": {
+        "neighbors": [
+            {
+                "name": "潘家园",
+                "distance": 1073,
+                "line": "十号线"
+            },
+            {
+                "name": "分钟寺",
+                "distance": 1804,
+                "line": "十号线"
+            },
+            {
+                "name": "方庄",
+                "distance": 1618,
+                "line": "十四号线"
+            },
+            {
+                "name": "北工大西门",
+                "distance": 2423,
+                "line": "十四号线"
+            },
+            {
+                "name": "周家庄",
+                "distance": 1672,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": true
+    },
+    "分钟寺": {
+        "neighbors": [
+            {
+                "name": "十里河",
+                "distance": 1804,
+                "line": "十号线"
+            },
+            {
+                "name": "成寿寺",
+                "distance": 1058,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "成寿寺": {
+        "neighbors": [
+            {
+                "name": "分钟寺",
+                "distance": 1058,
+                "line": "十号线"
+            },
+            {
+                "name": "宋家庄",
+                "distance": 1677,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "石榴庄": {
+        "neighbors": [
+            {
+                "name": "宋家庄",
+                "distance": 1269,
+                "line": "十号线"
+            },
+            {
+                "name": "大红门",
+                "distance": 1244,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大红门": {
+        "neighbors": [
+            {
+                "name": "石榴庄",
+                "distance": 1244,
+                "line": "十号线"
+            },
+            {
+                "name": "角门东",
+                "distance": 1130,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "角门东": {
+        "neighbors": [
+            {
+                "name": "大红门",
+                "distance": 1130,
+                "line": "十号线"
+            },
+            {
+                "name": "角门西",
+                "distance": 1254,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "草桥": {
+        "neighbors": [
+            {
+                "name": "角门西",
+                "distance": 1688,
+                "line": "十号线"
+            },
+            {
+                "name": "纪家庙",
+                "distance": 1547,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "纪家庙": {
+        "neighbors": [
+            {
+                "name": "草桥",
+                "distance": 1547,
+                "line": "十号线"
+            },
+            {
+                "name": "首经贸",
+                "distance": 1119,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "首经贸": {
+        "neighbors": [
+            {
+                "name": "纪家庙",
+                "distance": 1119,
+                "line": "十号线"
+            },
+            {
+                "name": "丰台站",
+                "distance": 1717,
+                "line": "十号线"
+            },
+            {
+                "name": "东管头南",
+                "distance": 1136,
+                "line": "房山线"
+            },
+            {
+                "name": "花乡东桥",
+                "distance": 1793,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "丰台站": {
+        "neighbors": [
+            {
+                "name": "首经贸",
+                "distance": 1717,
+                "line": "十号线"
+            },
+            {
+                "name": "泥洼",
+                "distance": 954,
+                "line": "十号线"
+            },
+            {
+                "name": "东管头南",
+                "distance": 1794,
+                "line": "十六号线"
+            },
+            {
+                "name": "丰台南路",
+                "distance": 1420,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "泥洼": {
+        "neighbors": [
+            {
+                "name": "丰台站",
+                "distance": 954,
+                "line": "十号线"
+            },
+            {
+                "name": "西局",
+                "distance": 749,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西局": {
+        "neighbors": [
+            {
+                "name": "泥洼",
+                "distance": 749,
+                "line": "十号线"
+            },
+            {
+                "name": "六里桥",
+                "distance": 1584,
+                "line": "十号线"
+            },
+            {
+                "name": "七里庄",
+                "distance": 845,
+                "line": "十四号线"
+            },
+            {
+                "name": "东管头",
+                "distance": 1489,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "莲花桥": {
+        "neighbors": [
+            {
+                "name": "六里桥",
+                "distance": 2365,
+                "line": "十号线"
+            },
+            {
+                "name": "公主坟",
+                "distance": 1041,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西钓鱼台": {
+        "neighbors": [
+            {
+                "name": "公主坟",
+                "distance": 2386,
+                "line": "十号线"
+            },
+            {
+                "name": "慈寿寺",
+                "distance": 1214,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "车道沟": {
+        "neighbors": [
+            {
+                "name": "慈寿寺",
+                "distance": 1590,
+                "line": "十号线"
+            },
+            {
+                "name": "长春桥",
+                "distance": 1205,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "长春桥": {
+        "neighbors": [
+            {
+                "name": "车道沟",
+                "distance": 1205,
+                "line": "十号线"
+            },
+            {
+                "name": "火器营",
+                "distance": 778,
+                "line": "十号线"
+            },
+            {
+                "name": "蓝靛厂",
+                "distance": 830,
+                "line": "十二号线"
+            },
+            {
+                "name": "苏州桥",
+                "distance": 1259,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "火器营": {
+        "neighbors": [
+            {
+                "name": "长春桥",
+                "distance": 778,
+                "line": "十号线"
+            },
+            {
+                "name": "巴沟",
+                "distance": 1441,
+                "line": "十号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "模式口": {
+        "neighbors": [
+            {
+                "name": "金安桥",
+                "distance": 1366,
+                "line": "十一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北辛安": {
+        "neighbors": [
+            {
+                "name": "金安桥",
+                "distance": 850,
+                "line": "十一号线"
+            },
+            {
+                "name": "新首钢",
+                "distance": 689,
+                "line": "十一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "新首钢": {
+        "neighbors": [
+            {
+                "name": "北辛安",
+                "distance": 689,
+                "line": "十一号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大钟寺": {
+        "neighbors": [
+            {
+                "name": "西直门",
+                "distance": 2839,
+                "line": "十三号线"
+            },
+            {
+                "name": "知春路",
+                "distance": 1206,
+                "line": "十三号线"
+            },
+            {
+                "name": "人民大学",
+                "distance": 1722,
+                "line": "十二号线"
+            },
+            {
+                "name": "蓟门桥",
+                "distance": 1072,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "五道口": {
+        "neighbors": [
+            {
+                "name": "知春路",
+                "distance": 1829,
+                "line": "十三号线"
+            },
+            {
+                "name": "上地",
+                "distance": 4866,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "上地": {
+        "neighbors": [
+            {
+                "name": "五道口",
+                "distance": 4866,
+                "line": "十三号线"
+            },
+            {
+                "name": "清河站",
+                "distance": 1018,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "清河站": {
+        "neighbors": [
+            {
+                "name": "上地",
+                "distance": 1018,
+                "line": "十三号线"
+            },
+            {
+                "name": "西二旗",
+                "distance": 1545,
+                "line": "十三号线"
+            },
+            {
+                "name": "西二旗",
+                "distance": 1546,
+                "line": "昌平线"
+            },
+            {
+                "name": "朱房北",
+                "distance": 1652,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "西二旗": {
+        "neighbors": [
+            {
+                "name": "清河站",
+                "distance": 1545,
+                "line": "十三号线"
+            },
+            {
+                "name": "龙泽",
+                "distance": 3623,
+                "line": "十三号线"
+            },
+            {
+                "name": "生命科学园",
+                "distance": 5440,
+                "line": "昌平线"
+            },
+            {
+                "name": "清河站",
+                "distance": 1546,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "龙泽": {
+        "neighbors": [
+            {
+                "name": "西二旗",
+                "distance": 3623,
+                "line": "十三号线"
+            },
+            {
+                "name": "回龙观",
+                "distance": 1423,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "回龙观": {
+        "neighbors": [
+            {
+                "name": "龙泽",
+                "distance": 1423,
+                "line": "十三号线"
+            },
+            {
+                "name": "霍营",
+                "distance": 2110,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北苑": {
+        "neighbors": [
+            {
+                "name": "立水桥",
+                "distance": 2272,
+                "line": "十三号线"
+            },
+            {
+                "name": "望京西",
+                "distance": 6720,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "望京西": {
+        "neighbors": [
+            {
+                "name": "北苑",
+                "distance": 6720,
+                "line": "十三号线"
+            },
+            {
+                "name": "芍药居",
+                "distance": 2152,
+                "line": "十三号线"
+            },
+            {
+                "name": "关庄",
+                "distance": 2039,
+                "line": "十五号线"
+            },
+            {
+                "name": "望京",
+                "distance": 1758,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "光熙门": {
+        "neighbors": [
+            {
+                "name": "芍药居",
+                "distance": 1110,
+                "line": "十三号线"
+            },
+            {
+                "name": "柳芳",
+                "distance": 1135,
+                "line": "十三号线"
+            },
+            {
+                "name": "和平西桥",
+                "distance": 1031,
+                "line": "十二号线"
+            },
+            {
+                "name": "西坝河",
+                "distance": 1202,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "柳芳": {
+        "neighbors": [
+            {
+                "name": "光熙门",
+                "distance": 1135,
+                "line": "十三号线"
+            },
+            {
+                "name": "东直门",
+                "distance": 1769,
+                "line": "十三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "张郭庄": {
+        "neighbors": [
+            {
+                "name": "园博园",
+                "distance": 1345,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "园博园": {
+        "neighbors": [
+            {
+                "name": "张郭庄",
+                "distance": 1345,
+                "line": "十四号线"
+            },
+            {
+                "name": "大瓦窑",
+                "distance": 4073,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大瓦窑": {
+        "neighbors": [
+            {
+                "name": "园博园",
+                "distance": 4073,
+                "line": "十四号线"
+            },
+            {
+                "name": "郭庄子",
+                "distance": 1236,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "郭庄子": {
+        "neighbors": [
+            {
+                "name": "大瓦窑",
+                "distance": 1236,
+                "line": "十四号线"
+            },
+            {
+                "name": "大井",
+                "distance": 2044,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大井": {
+        "neighbors": [
+            {
+                "name": "郭庄子",
+                "distance": 2044,
+                "line": "十四号线"
+            },
+            {
+                "name": "七里庄",
+                "distance": 1579,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东管头": {
+        "neighbors": [
+            {
+                "name": "西局",
+                "distance": 1489,
+                "line": "十四号线"
+            },
+            {
+                "name": "丽泽商务区",
+                "distance": 958,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "丽泽商务区": {
+        "neighbors": [
+            {
+                "name": "东管头",
+                "distance": 958,
+                "line": "十四号线"
+            },
+            {
+                "name": "菜户营",
+                "distance": 828,
+                "line": "十四号线"
+            },
+            {
+                "name": "红莲南路",
+                "distance": 1241,
+                "line": "十六号线"
+            },
+            {
+                "name": "东管头南",
+                "distance": 1803,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "菜户营": {
+        "neighbors": [
+            {
+                "name": "丽泽商务区",
+                "distance": 828,
+                "line": "十四号线"
+            },
+            {
+                "name": "西铁营",
+                "distance": 1462,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西铁营": {
+        "neighbors": [
+            {
+                "name": "菜户营",
+                "distance": 1462,
+                "line": "十四号线"
+            },
+            {
+                "name": "景风门",
+                "distance": 883,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "景风门": {
+        "neighbors": [
+            {
+                "name": "西铁营",
+                "distance": 883,
+                "line": "十四号线"
+            },
+            {
+                "name": "北京南站",
+                "distance": 1164,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "景泰": {
+        "neighbors": [
+            {
+                "name": "永定门外",
+                "distance": 1119,
+                "line": "十四号线"
+            },
+            {
+                "name": "蒲黄榆",
+                "distance": 1025,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "方庄": {
+        "neighbors": [
+            {
+                "name": "蒲黄榆",
+                "distance": 1486,
+                "line": "十四号线"
+            },
+            {
+                "name": "十里河",
+                "distance": 1618,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北工大西门": {
+        "neighbors": [
+            {
+                "name": "十里河",
+                "distance": 2423,
+                "line": "十四号线"
+            },
+            {
+                "name": "平乐园",
+                "distance": 1128,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "平乐园": {
+        "neighbors": [
+            {
+                "name": "北工大西门",
+                "distance": 1128,
+                "line": "十四号线"
+            },
+            {
+                "name": "九龙山",
+                "distance": 897,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "朝阳公园": {
+        "neighbors": [
+            {
+                "name": "金台路",
+                "distance": 1085,
+                "line": "十四号线"
+            },
+            {
+                "name": "枣营",
+                "distance": 1221,
+                "line": "十四号线"
+            },
+            {
+                "name": "团结湖",
+                "distance": 1757,
+                "line": "三号线"
+            },
+            {
+                "name": "石佛营",
+                "distance": 1669,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "枣营": {
+        "neighbors": [
+            {
+                "name": "朝阳公园",
+                "distance": 1221,
+                "line": "十四号线"
+            },
+            {
+                "name": "东风北桥",
+                "distance": 2173,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东风北桥": {
+        "neighbors": [
+            {
+                "name": "枣营",
+                "distance": 2173,
+                "line": "十四号线"
+            },
+            {
+                "name": "将台",
+                "distance": 1600,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "将台": {
+        "neighbors": [
+            {
+                "name": "东风北桥",
+                "distance": 1600,
+                "line": "十四号线"
+            },
+            {
+                "name": "望京南",
+                "distance": 1847,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "望京南": {
+        "neighbors": [
+            {
+                "name": "将台",
+                "distance": 1847,
+                "line": "十四号线"
+            },
+            {
+                "name": "阜通",
+                "distance": 1168,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "阜通": {
+        "neighbors": [
+            {
+                "name": "望京南",
+                "distance": 1168,
+                "line": "十四号线"
+            },
+            {
+                "name": "望京",
+                "distance": 903,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "望京": {
+        "neighbors": [
+            {
+                "name": "阜通",
+                "distance": 903,
+                "line": "十四号线"
+            },
+            {
+                "name": "东湖渠",
+                "distance": 1283,
+                "line": "十四号线"
+            },
+            {
+                "name": "望京西",
+                "distance": 1758,
+                "line": "十五号线"
+            },
+            {
+                "name": "望京东",
+                "distance": 1652,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "东湖渠": {
+        "neighbors": [
+            {
+                "name": "望京",
+                "distance": 1283,
+                "line": "十四号线"
+            },
+            {
+                "name": "来广营",
+                "distance": 1100,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "来广营": {
+        "neighbors": [
+            {
+                "name": "东湖渠",
+                "distance": 1100,
+                "line": "十四号线"
+            },
+            {
+                "name": "善各庄",
+                "distance": 1364,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "善各庄": {
+        "neighbors": [
+            {
+                "name": "来广营",
+                "distance": 1364,
+                "line": "十四号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "清华东路西口": {
+        "neighbors": [
+            {
+                "name": "六道口",
+                "distance": 1144,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "六道口": {
+        "neighbors": [
+            {
+                "name": "清华东路西口",
+                "distance": 1144,
+                "line": "十五号线"
+            },
+            {
+                "name": "北沙滩",
+                "distance": 1337,
+                "line": "十五号线"
+            },
+            {
+                "name": "学知园",
+                "distance": 1683,
+                "line": "昌平线"
+            },
+            {
+                "name": "学院桥",
+                "distance": 1312,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "北沙滩": {
+        "neighbors": [
+            {
+                "name": "六道口",
+                "distance": 1337,
+                "line": "十五号线"
+            },
+            {
+                "name": "奥林匹克公园",
+                "distance": 1999,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "安立路": {
+        "neighbors": [
+            {
+                "name": "奥林匹克公园",
+                "distance": 1368,
+                "line": "十五号线"
+            },
+            {
+                "name": "大屯路东",
+                "distance": 938,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "关庄": {
+        "neighbors": [
+            {
+                "name": "大屯路东",
+                "distance": 1087,
+                "line": "十五号线"
+            },
+            {
+                "name": "望京西",
+                "distance": 2039,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "望京东": {
+        "neighbors": [
+            {
+                "name": "望京",
+                "distance": 1652,
+                "line": "十五号线"
+            },
+            {
+                "name": "崔各庄",
+                "distance": 2295,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "崔各庄": {
+        "neighbors": [
+            {
+                "name": "望京东",
+                "distance": 2295,
+                "line": "十五号线"
+            },
+            {
+                "name": "马泉营",
+                "distance": 2008,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "马泉营": {
+        "neighbors": [
+            {
+                "name": "崔各庄",
+                "distance": 2008,
+                "line": "十五号线"
+            },
+            {
+                "name": "孙河",
+                "distance": 3309,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "孙河": {
+        "neighbors": [
+            {
+                "name": "马泉营",
+                "distance": 3309,
+                "line": "十五号线"
+            },
+            {
+                "name": "国展",
+                "distance": 3386,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "国展": {
+        "neighbors": [
+            {
+                "name": "孙河",
+                "distance": 3386,
+                "line": "十五号线"
+            },
+            {
+                "name": "花梨坎",
+                "distance": 1615,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "花梨坎": {
+        "neighbors": [
+            {
+                "name": "国展",
+                "distance": 1615,
+                "line": "十五号线"
+            },
+            {
+                "name": "后沙峪",
+                "distance": 3354,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "后沙峪": {
+        "neighbors": [
+            {
+                "name": "花梨坎",
+                "distance": 3354,
+                "line": "十五号线"
+            },
+            {
+                "name": "南法信",
+                "distance": 4576,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "南法信": {
+        "neighbors": [
+            {
+                "name": "后沙峪",
+                "distance": 4576,
+                "line": "十五号线"
+            },
+            {
+                "name": "石门",
+                "distance": 2712,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "石门": {
+        "neighbors": [
+            {
+                "name": "南法信",
+                "distance": 2712,
+                "line": "十五号线"
+            },
+            {
+                "name": "顺义",
+                "distance": 1331,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "顺义": {
+        "neighbors": [
+            {
+                "name": "石门",
+                "distance": 1331,
+                "line": "十五号线"
+            },
+            {
+                "name": "俸伯",
+                "distance": 2441,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "俸伯": {
+        "neighbors": [
+            {
+                "name": "顺义",
+                "distance": 2441,
+                "line": "十五号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北安河": {
+        "neighbors": [
+            {
+                "name": "温阳路",
+                "distance": 2653,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "温阳路": {
+        "neighbors": [
+            {
+                "name": "北安河",
+                "distance": 2653,
+                "line": "十六号线"
+            },
+            {
+                "name": "稻香湖路",
+                "distance": 2310,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "稻香湖路": {
+        "neighbors": [
+            {
+                "name": "温阳路",
+                "distance": 2310,
+                "line": "十六号线"
+            },
+            {
+                "name": "屯佃",
+                "distance": 2352,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "屯佃": {
+        "neighbors": [
+            {
+                "name": "稻香湖路",
+                "distance": 2352,
+                "line": "十六号线"
+            },
+            {
+                "name": "永丰",
+                "distance": 1961,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "永丰": {
+        "neighbors": [
+            {
+                "name": "屯佃",
+                "distance": 1961,
+                "line": "十六号线"
+            },
+            {
+                "name": "永丰南",
+                "distance": 1315,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "永丰南": {
+        "neighbors": [
+            {
+                "name": "永丰",
+                "distance": 1315,
+                "line": "十六号线"
+            },
+            {
+                "name": "西北旺",
+                "distance": 2108,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西北旺": {
+        "neighbors": [
+            {
+                "name": "永丰南",
+                "distance": 2108,
+                "line": "十六号线"
+            },
+            {
+                "name": "马连洼",
+                "distance": 2196,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "马连洼": {
+        "neighbors": [
+            {
+                "name": "西北旺",
+                "distance": 2196,
+                "line": "十六号线"
+            },
+            {
+                "name": "农大南路",
+                "distance": 1517,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "农大南路": {
+        "neighbors": [
+            {
+                "name": "马连洼",
+                "distance": 1517,
+                "line": "十六号线"
+            },
+            {
+                "name": "西苑",
+                "distance": 2690,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "万泉河桥": {
+        "neighbors": [
+            {
+                "name": "西苑",
+                "distance": 1980,
+                "line": "十六号线"
+            },
+            {
+                "name": "苏州街",
+                "distance": 1486,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "苏州桥": {
+        "neighbors": [
+            {
+                "name": "苏州街",
+                "distance": 1497,
+                "line": "十六号线"
+            },
+            {
+                "name": "万寿寺",
+                "distance": 1610,
+                "line": "十六号线"
+            },
+            {
+                "name": "长春桥",
+                "distance": 1259,
+                "line": "十二号线"
+            },
+            {
+                "name": "人民大学",
+                "distance": 1579,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "万寿寺": {
+        "neighbors": [
+            {
+                "name": "苏州桥",
+                "distance": 1610,
+                "line": "十六号线"
+            },
+            {
+                "name": "国家图书馆",
+                "distance": 1721,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "甘家口": {
+        "neighbors": [
+            {
+                "name": "二里沟",
+                "distance": 1046,
+                "line": "十六号线"
+            },
+            {
+                "name": "玉渊潭东门",
+                "distance": 970,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "玉渊潭东门": {
+        "neighbors": [
+            {
+                "name": "甘家口",
+                "distance": 970,
+                "line": "十六号线"
+            },
+            {
+                "name": "木樨地",
+                "distance": 565,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "红莲南路": {
+        "neighbors": [
+            {
+                "name": "达官营",
+                "distance": 1552,
+                "line": "十六号线"
+            },
+            {
+                "name": "丽泽商务区",
+                "distance": 1241,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东管头南": {
+        "neighbors": [
+            {
+                "name": "丽泽商务区",
+                "distance": 1803,
+                "line": "十六号线"
+            },
+            {
+                "name": "丰台站",
+                "distance": 1794,
+                "line": "十六号线"
+            },
+            {
+                "name": "首经贸",
+                "distance": 1136,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "富丰桥": {
+        "neighbors": [
+            {
+                "name": "丰台南路",
+                "distance": 1187,
+                "line": "十六号线"
+            },
+            {
+                "name": "看丹",
+                "distance": 1226,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "看丹": {
+        "neighbors": [
+            {
+                "name": "富丰桥",
+                "distance": 1226,
+                "line": "十六号线"
+            },
+            {
+                "name": "榆树庄",
+                "distance": 1442,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "榆树庄": {
+        "neighbors": [
+            {
+                "name": "看丹",
+                "distance": 1442,
+                "line": "十六号线"
+            },
+            {
+                "name": "洪泰庄",
+                "distance": 1681,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "洪泰庄": {
+        "neighbors": [
+            {
+                "name": "榆树庄",
+                "distance": 1681,
+                "line": "十六号线"
+            },
+            {
+                "name": "宛平城",
+                "distance": 1713,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "宛平城": {
+        "neighbors": [
+            {
+                "name": "洪泰庄",
+                "distance": 1713,
+                "line": "十六号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "周家庄": {
+        "neighbors": [
+            {
+                "name": "十里河",
+                "distance": 1672,
+                "line": "十七号线1"
+            },
+            {
+                "name": "十八里店",
+                "distance": 2349,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": false
+    },
+    "十八里店": {
+        "neighbors": [
+            {
+                "name": "周家庄",
+                "distance": 2349,
+                "line": "十七号线1"
+            },
+            {
+                "name": "北神树",
+                "distance": 5840,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北神树": {
+        "neighbors": [
+            {
+                "name": "十八里店",
+                "distance": 5840,
+                "line": "十七号线1"
+            },
+            {
+                "name": "次渠北",
+                "distance": 2334,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": false
+    },
+    "次渠北": {
+        "neighbors": [
+            {
+                "name": "北神树",
+                "distance": 2334,
+                "line": "十七号线1"
+            },
+            {
+                "name": "次渠",
+                "distance": 1455,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": false
+    },
+    "次渠": {
+        "neighbors": [
+            {
+                "name": "次渠北",
+                "distance": 1455,
+                "line": "十七号线1"
+            },
+            {
+                "name": "嘉会湖",
+                "distance": 2125,
+                "line": "十七号线1"
+            },
+            {
+                "name": "次渠南",
+                "distance": 1281,
+                "line": "亦庄线"
+            },
+            {
+                "name": "亦庄火车站",
+                "distance": 1334,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "嘉会湖": {
+        "neighbors": [
+            {
+                "name": "次渠",
+                "distance": 2125,
+                "line": "十七号线1"
+            }
+        ],
+        "is_transfer": false
+    },
+    "工人体育场": {
+        "neighbors": [
+            {
+                "name": "左家庄",
+                "distance": 2324,
+                "line": "十七号线2"
+            },
+            {
+                "name": "东四十条",
+                "distance": 1269,
+                "line": "三号线"
+            },
+            {
+                "name": "团结湖",
+                "distance": 934,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "左家庄": {
+        "neighbors": [
+            {
+                "name": "工人体育场",
+                "distance": 2324,
+                "line": "十七号线2"
+            },
+            {
+                "name": "西坝河",
+                "distance": 2411,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "西坝河": {
+        "neighbors": [
+            {
+                "name": "左家庄",
+                "distance": 2411,
+                "line": "十七号线2"
+            },
+            {
+                "name": "太阳宫",
+                "distance": 1207,
+                "line": "十七号线2"
+            },
+            {
+                "name": "光熙门",
+                "distance": 1202,
+                "line": "十二号线"
+            },
+            {
+                "name": "三元桥",
+                "distance": 1775,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "红军营": {
+        "neighbors": [
+            {
+                "name": "太阳宫",
+                "distance": 7522,
+                "line": "十七号线2"
+            },
+            {
+                "name": "清河营",
+                "distance": 1923,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "清河营": {
+        "neighbors": [
+            {
+                "name": "红军营",
+                "distance": 1923,
+                "line": "十七号线2"
+            },
+            {
+                "name": "天通苑东",
+                "distance": 1935,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "天通苑东": {
+        "neighbors": [
+            {
+                "name": "清河营",
+                "distance": 1935,
+                "line": "十七号线2"
+            },
+            {
+                "name": "未来科学城",
+                "distance": 5848,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "未来科学城": {
+        "neighbors": [
+            {
+                "name": "天通苑东",
+                "distance": 5848,
+                "line": "十七号线2"
+            },
+            {
+                "name": "未来科学城北",
+                "distance": 1724,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "未来科学城北": {
+        "neighbors": [
+            {
+                "name": "未来科学城",
+                "distance": 1724,
+                "line": "十七号线2"
+            }
+        ],
+        "is_transfer": false
+    },
+    "昌平西山口": {
+        "neighbors": [
+            {
+                "name": "十三陵景区",
+                "distance": 1213,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "十三陵景区": {
+        "neighbors": [
+            {
+                "name": "昌平西山口",
+                "distance": 1213,
+                "line": "昌平线"
+            },
+            {
+                "name": "昌平",
+                "distance": 2812,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "昌平": {
+        "neighbors": [
+            {
+                "name": "十三陵景区",
+                "distance": 2812,
+                "line": "昌平线"
+            },
+            {
+                "name": "昌平东关",
+                "distance": 2433,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "昌平东关": {
+        "neighbors": [
+            {
+                "name": "昌平",
+                "distance": 2433,
+                "line": "昌平线"
+            },
+            {
+                "name": "北邵洼",
+                "distance": 1683,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北邵洼": {
+        "neighbors": [
+            {
+                "name": "昌平东关",
+                "distance": 1683,
+                "line": "昌平线"
+            },
+            {
+                "name": "南邵",
+                "distance": 1958,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "南邵": {
+        "neighbors": [
+            {
+                "name": "北邵洼",
+                "distance": 1958,
+                "line": "昌平线"
+            },
+            {
+                "name": "沙河高教园",
+                "distance": 5357,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "沙河高教园": {
+        "neighbors": [
+            {
+                "name": "南邵",
+                "distance": 5357,
+                "line": "昌平线"
+            },
+            {
+                "name": "沙河",
+                "distance": 1964,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "沙河": {
+        "neighbors": [
+            {
+                "name": "沙河高教园",
+                "distance": 1964,
+                "line": "昌平线"
+            },
+            {
+                "name": "巩华城",
+                "distance": 2025,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "巩华城": {
+        "neighbors": [
+            {
+                "name": "沙河",
+                "distance": 2025,
+                "line": "昌平线"
+            },
+            {
+                "name": "朱辛庄",
+                "distance": 3799,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "生命科学园": {
+        "neighbors": [
+            {
+                "name": "朱辛庄",
+                "distance": 2367,
+                "line": "昌平线"
+            },
+            {
+                "name": "西二旗",
+                "distance": 5440,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "朱房北": {
+        "neighbors": [
+            {
+                "name": "清河站",
+                "distance": 1652,
+                "line": "昌平线"
+            },
+            {
+                "name": "清河小营桥",
+                "distance": 1158,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "清河小营桥": {
+        "neighbors": [
+            {
+                "name": "朱房北",
+                "distance": 1158,
+                "line": "昌平线"
+            },
+            {
+                "name": "学知园",
+                "distance": 2366,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "学知园": {
+        "neighbors": [
+            {
+                "name": "清河小营桥",
+                "distance": 2366,
+                "line": "昌平线"
+            },
+            {
+                "name": "六道口",
+                "distance": 1683,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "学院桥": {
+        "neighbors": [
+            {
+                "name": "六道口",
+                "distance": 1312,
+                "line": "昌平线"
+            },
+            {
+                "name": "西土城",
+                "distance": 1481,
+                "line": "昌平线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "蓟门桥": {
+        "neighbors": [
+            {
+                "name": "西土城",
+                "distance": 808,
+                "line": "昌平线"
+            },
+            {
+                "name": "大钟寺",
+                "distance": 1072,
+                "line": "十二号线"
+            },
+            {
+                "name": "北太平庄",
+                "distance": 1204,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "肖村": {
+        "neighbors": [
+            {
+                "name": "宋家庄",
+                "distance": 2631,
+                "line": "亦庄线"
+            },
+            {
+                "name": "小红门",
+                "distance": 1275,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "小红门": {
+        "neighbors": [
+            {
+                "name": "肖村",
+                "distance": 1275,
+                "line": "亦庄线"
+            },
+            {
+                "name": "旧宫",
+                "distance": 2366,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "旧宫": {
+        "neighbors": [
+            {
+                "name": "小红门",
+                "distance": 2366,
+                "line": "亦庄线"
+            },
+            {
+                "name": "亦庄桥",
+                "distance": 1982,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "亦庄桥": {
+        "neighbors": [
+            {
+                "name": "旧宫",
+                "distance": 1982,
+                "line": "亦庄线"
+            },
+            {
+                "name": "亦庄文化园",
+                "distance": 993,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "亦庄文化园": {
+        "neighbors": [
+            {
+                "name": "亦庄桥",
+                "distance": 993,
+                "line": "亦庄线"
+            },
+            {
+                "name": "万源街",
+                "distance": 1728,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "万源街": {
+        "neighbors": [
+            {
+                "name": "亦庄文化园",
+                "distance": 1728,
+                "line": "亦庄线"
+            },
+            {
+                "name": "荣京东街",
+                "distance": 1280,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "荣京东街": {
+        "neighbors": [
+            {
+                "name": "万源街",
+                "distance": 1280,
+                "line": "亦庄线"
+            },
+            {
+                "name": "荣昌东街",
+                "distance": 1355,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "荣昌东街": {
+        "neighbors": [
+            {
+                "name": "荣京东街",
+                "distance": 1355,
+                "line": "亦庄线"
+            },
+            {
+                "name": "同济南路",
+                "distance": 2337,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "同济南路": {
+        "neighbors": [
+            {
+                "name": "荣昌东街",
+                "distance": 2337,
+                "line": "亦庄线"
+            },
+            {
+                "name": "经海路",
+                "distance": 2265,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "经海路": {
+        "neighbors": [
+            {
+                "name": "同济南路",
+                "distance": 2265,
+                "line": "亦庄线"
+            },
+            {
+                "name": "次渠南",
+                "distance": 2086,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "次渠南": {
+        "neighbors": [
+            {
+                "name": "经海路",
+                "distance": 2086,
+                "line": "亦庄线"
+            },
+            {
+                "name": "次渠",
+                "distance": 1281,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "亦庄火车站": {
+        "neighbors": [
+            {
+                "name": "次渠",
+                "distance": 1334,
+                "line": "亦庄线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "花乡东桥": {
+        "neighbors": [
+            {
+                "name": "首经贸",
+                "distance": 1793,
+                "line": "房山线"
+            },
+            {
+                "name": "白盆窑",
+                "distance": 1668,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "白盆窑": {
+        "neighbors": [
+            {
+                "name": "花乡东桥",
+                "distance": 1668,
+                "line": "房山线"
+            },
+            {
+                "name": "郭公庄",
+                "distance": 1138,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "大葆台": {
+        "neighbors": [
+            {
+                "name": "郭公庄",
+                "distance": 1405,
+                "line": "房山线"
+            },
+            {
+                "name": "稻田",
+                "distance": 6466,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "稻田": {
+        "neighbors": [
+            {
+                "name": "大葆台",
+                "distance": 6466,
+                "line": "房山线"
+            },
+            {
+                "name": "长阳",
+                "distance": 4041,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "长阳": {
+        "neighbors": [
+            {
+                "name": "稻田",
+                "distance": 4041,
+                "line": "房山线"
+            },
+            {
+                "name": "篱笆房",
+                "distance": 2150,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "篱笆房": {
+        "neighbors": [
+            {
+                "name": "长阳",
+                "distance": 2150,
+                "line": "房山线"
+            },
+            {
+                "name": "广阳城",
+                "distance": 1474,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "广阳城": {
+        "neighbors": [
+            {
+                "name": "篱笆房",
+                "distance": 1474,
+                "line": "房山线"
+            },
+            {
+                "name": "良乡大学城北",
+                "distance": 2003,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "良乡大学城北": {
+        "neighbors": [
+            {
+                "name": "广阳城",
+                "distance": 2003,
+                "line": "房山线"
+            },
+            {
+                "name": "良乡大学城",
+                "distance": 1188,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "良乡大学城": {
+        "neighbors": [
+            {
+                "name": "良乡大学城北",
+                "distance": 1188,
+                "line": "房山线"
+            },
+            {
+                "name": "良乡大学城西",
+                "distance": 1738,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "良乡大学城西": {
+        "neighbors": [
+            {
+                "name": "良乡大学城",
+                "distance": 1738,
+                "line": "房山线"
+            },
+            {
+                "name": "良乡南关",
+                "distance": 1332,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "良乡南关": {
+        "neighbors": [
+            {
+                "name": "良乡大学城西",
+                "distance": 1332,
+                "line": "房山线"
+            },
+            {
+                "name": "苏庄",
+                "distance": 1330,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "苏庄": {
+        "neighbors": [
+            {
+                "name": "良乡南关",
+                "distance": 1330,
+                "line": "房山线"
+            },
+            {
+                "name": "阎村东",
+                "distance": 2200,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "阎村东": {
+        "neighbors": [
+            {
+                "name": "苏庄",
+                "distance": 2200,
+                "line": "房山线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "石厂": {
+        "neighbors": [
+            {
+                "name": "小园",
+                "distance": 1297,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "小园": {
+        "neighbors": [
+            {
+                "name": "石厂",
+                "distance": 1297,
+                "line": "s1线"
+            },
+            {
+                "name": "栗园庄",
+                "distance": 1266,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "栗园庄": {
+        "neighbors": [
+            {
+                "name": "小园",
+                "distance": 1266,
+                "line": "s1线"
+            },
+            {
+                "name": "上岸",
+                "distance": 1044,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "上岸": {
+        "neighbors": [
+            {
+                "name": "栗园庄",
+                "distance": 1044,
+                "line": "s1线"
+            },
+            {
+                "name": "桥户营",
+                "distance": 1065,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "桥户营": {
+        "neighbors": [
+            {
+                "name": "上岸",
+                "distance": 1065,
+                "line": "s1线"
+            },
+            {
+                "name": "四道桥",
+                "distance": 834,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "四道桥": {
+        "neighbors": [
+            {
+                "name": "桥户营",
+                "distance": 834,
+                "line": "s1线"
+            },
+            {
+                "name": "金安桥",
+                "distance": 2736,
+                "line": "s1线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "3号航站楼": {
+        "neighbors": [
+            {
+                "name": "三元桥",
+                "distance": 18322,
+                "line": "首都机场线"
+            },
+            {
+                "name": "2号航站楼",
+                "distance": 7243,
+                "line": "首都机场线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "2号航站楼": {
+        "neighbors": [
+            {
+                "name": "3号航站楼",
+                "distance": 7243,
+                "line": "首都机场线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "四季青桥": {
+        "neighbors": [
+            {
+                "name": "蓝靛厂",
+                "distance": 2193,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "蓝靛厂": {
+        "neighbors": [
+            {
+                "name": "四季青桥",
+                "distance": 2193,
+                "line": "十二号线"
+            },
+            {
+                "name": "长春桥",
+                "distance": 830,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "北太平庄": {
+        "neighbors": [
+            {
+                "name": "蓟门桥",
+                "distance": 1204,
+                "line": "十二号线"
+            },
+            {
+                "name": "马甸桥",
+                "distance": 1022,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "马甸桥": {
+        "neighbors": [
+            {
+                "name": "北太平庄",
+                "distance": 1022,
+                "line": "十二号线"
+            },
+            {
+                "name": "安华桥",
+                "distance": 1230,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "安贞桥": {
+        "neighbors": [
+            {
+                "name": "安华桥",
+                "distance": 966,
+                "line": "十二号线"
+            },
+            {
+                "name": "和平西桥",
+                "distance": 860,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "将台西": {
+        "neighbors": [
+            {
+                "name": "三元桥",
+                "distance": 2311,
+                "line": "十二号线"
+            },
+            {
+                "name": "高家园",
+                "distance": 1397,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "高家园": {
+        "neighbors": [
+            {
+                "name": "将台西",
+                "distance": 1397,
+                "line": "十二号线"
+            },
+            {
+                "name": "驼房营",
+                "distance": 1172,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "驼房营": {
+        "neighbors": [
+            {
+                "name": "高家园",
+                "distance": 1172,
+                "line": "十二号线"
+            },
+            {
+                "name": "东坝西",
+                "distance": 2672,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东坝西": {
+        "neighbors": [
+            {
+                "name": "驼房营",
+                "distance": 2672,
+                "line": "十二号线"
+            },
+            {
+                "name": "东坝北",
+                "distance": 2045,
+                "line": "十二号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东坝北": {
+        "neighbors": [
+            {
+                "name": "东坝西",
+                "distance": 2045,
+                "line": "十二号线"
+            },
+            {
+                "name": "东坝",
+                "distance": 1621,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": true
+    },
+    "石佛营": {
+        "neighbors": [
+            {
+                "name": "朝阳公园",
+                "distance": 1669,
+                "line": "三号线"
+            },
+            {
+                "name": "朝阳站",
+                "distance": 1218,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "朝阳站": {
+        "neighbors": [
+            {
+                "name": "石佛营",
+                "distance": 1218,
+                "line": "三号线"
+            },
+            {
+                "name": "姚家园",
+                "distance": 2093,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "姚家园": {
+        "neighbors": [
+            {
+                "name": "朝阳站",
+                "distance": 2093,
+                "line": "三号线"
+            },
+            {
+                "name": "东坝南",
+                "distance": 2362,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东坝南": {
+        "neighbors": [
+            {
+                "name": "姚家园",
+                "distance": 2362,
+                "line": "三号线"
+            },
+            {
+                "name": "东坝",
+                "distance": 1544,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": false
+    },
+    "东坝": {
+        "neighbors": [
+            {
+                "name": "东坝南",
+                "distance": 1544,
+                "line": "三号线"
+            },
+            {
+                "name": "东坝北",
+                "distance": 1621,
+                "line": "三号线"
+            }
+        ],
+        "is_transfer": false
+    }
+}
