@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 
 def process_line_info(file_path):
@@ -33,12 +34,13 @@ def process_line_info(file_path):
 
 
 if __name__ == "__main__":
-    # 假设你的线路信息存放在 "line_info.txt" 文件中
-    file_path = "C:\\Users\\23842\\PycharmProjects\\pythonProject\\underway\\距离"
+    base_dir = Path(__file__).resolve().parents[1]
+    data_dir = base_dir / "data"
+    file_path = str((data_dir / "距离").resolve())
     line_orders = process_line_info(file_path)
 
     # 将处理后的结果保存到 JSON 文件中
-    output_path = "line_orders.json"
+    output_path = str((data_dir / "line_orders.json").resolve())
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(line_orders, f, ensure_ascii=False, indent=2)
 

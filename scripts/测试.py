@@ -1,8 +1,11 @@
 import json
 import os
+from pathlib import Path
 
-# 文件路径
-file_path = r"C:\Users\23842\PycharmProjects\pythonProject\underway\subway_times.json"
+# 文件路径（改为项目相对路径 data/subway_times.json）
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = BASE_DIR / "data"
+file_path = str((DATA_DIR / "subway_times.json").resolve())
 
 # 检查文件是否存在
 if not os.path.exists(file_path):

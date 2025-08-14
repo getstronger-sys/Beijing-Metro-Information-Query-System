@@ -1,6 +1,7 @@
 import json
 from collections import defaultdict
 import os
+from pathlib import Path
 
 
 def adjust_data_format(original_data):
@@ -42,9 +43,11 @@ def adjust_data_format(original_data):
 
 
 def main():
-    # 文件路径
-    input_file = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\processed_subway_data.json"
-    output_file = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\adjusted_subway_data.json"
+    # 文件路径（改为项目相对路径 data/）
+    base_dir = Path(__file__).resolve().parents[1]
+    data_dir = base_dir / "data"
+    input_file = str((data_dir / "processed_subway_data.json").resolve())
+    output_file = str((data_dir / "adjusted_subway_data.json").resolve())
 
     # 检查文件是否存在
     if not os.path.exists(input_file):

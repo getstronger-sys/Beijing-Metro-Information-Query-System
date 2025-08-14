@@ -1,6 +1,7 @@
 import pandas as pd
 import json
 import re
+from pathlib import Path
 
 
 def process_circular_departure_times(file_path):
@@ -36,9 +37,10 @@ def process_circular_departure_times(file_path):
 
 
 if __name__ == "__main__":
-    # 假设发车时刻数据存放在 Excel 文件 "circular_departures.xlsx" 中
-    input_file = "E:\\Desktop\\项目\\数据结构课程设计大作业_2023213677_李炜仪\\数据结构课程设计大作业_2023213677_李炜仪_源码\\地铁环线.xlsx"
-    output_path = "circular_departure_times.json"
+    BASE_DIR = Path(__file__).resolve().parents[1]
+    DATA_DIR = BASE_DIR / "data"
+    input_file = str((DATA_DIR / "地铁环线.xlsx").resolve())
+    output_path = str((DATA_DIR / "circular_departure_times.json").resolve())
 
     departure_data = process_circular_departure_times(input_file)
 

@@ -1,9 +1,12 @@
 import re
 import json
+from pathlib import Path
 
-# 原始数据文件路径
-data_file = r'E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\距离'
-output_file = 'processed_subway_data.json'
+# 原始数据文件路径（改为项目相对路径 data/）
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = BASE_DIR / 'data'
+data_file = str((DATA_DIR / '距离').resolve())
+output_file = str((DATA_DIR / 'processed_subway_data.json').resolve())
 
 # 读取并处理数据
 def process_subway_data(file_path):

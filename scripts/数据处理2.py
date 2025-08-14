@@ -1,5 +1,6 @@
 import json
 import os
+from pathlib import Path
 
 
 def transform_data(input_file, output_file):
@@ -56,6 +57,8 @@ def transform_data(input_file, output_file):
 
 
 if __name__ == "__main__":
-    input_json = "adjusted_subway_data.json"
-    output_json = "new_adjusted_subway_data.json"
+    base_dir = Path(__file__).resolve().parents[1]
+    data_dir = base_dir / "data"
+    input_json = str((data_dir / "adjusted_subway_data.json").resolve())
+    output_json = str((data_dir / "new_adjusted_subway_data.json").resolve())
     transform_data(input_json, output_json)

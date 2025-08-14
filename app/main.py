@@ -3,16 +3,19 @@ from tkinter import ttk, messagebox, scrolledtext
 import json
 import heapq
 import os
+from pathlib import Path
 from datetime import datetime, timedelta
 from heapq import heappush, heappop
 import time
 
-# 数据文件路径
-SUBWAY_TIMES_PATH = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\subway_times.json"
-CIRCULAR_TIMES_PATH = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\circular_departure_times.json"
-SUBWAY_DATA_PATH = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\new_adjusted_subway_data.json"
-LINE_ORDERS_PATH = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\line_orders.json"
-LOGO_PATH = r"E:\Desktop\项目\数据结构课程设计大作业_2023213677_李炜仪\数据结构课程设计大作业_2023213677_李炜仪_源码\logo.png"
+BASE_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = BASE_DIR / "data"
+ASSETS_DIR = BASE_DIR / "assets"
+SUBWAY_TIMES_PATH = str((DATA_DIR / "subway_times.json").resolve())
+CIRCULAR_TIMES_PATH = str((DATA_DIR / "circular_departure_times.json").resolve())
+SUBWAY_DATA_PATH = str((DATA_DIR / "new_adjusted_subway_data.json").resolve())
+LINE_ORDERS_PATH = str((DATA_DIR / "line_orders.json").resolve())
+LOGO_PATH = str((ASSETS_DIR / "logo.png").resolve())
 
 
 import heapq  # 用于优先队列，支持路径搜索中按时间或换乘数排序
